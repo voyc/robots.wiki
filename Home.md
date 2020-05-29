@@ -8,4 +8,6 @@ Welcome to the robots wiki!
 
 [[drones]]
 
+[[batteries]]
+
 [[components]]
