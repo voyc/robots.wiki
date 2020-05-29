@@ -29,3 +29,6 @@ step 3
 step 4
 *  add strategy, speed, position of balls after the shot, plan three shots ahead
 
+Library of photos of billiards tables in various stages of the game
+
+Software to detect rails, pockets, balls, cue ball, cue.
