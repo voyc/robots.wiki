@@ -1,0 +1,34 @@
+DJI Inspire 2 $3000
+* no camera, use your own camera and lenses
+
+DJI Mavic 2 Pro $1750
+* omni-directional obstacle avoidance: yes
+
+Skydio 2 $999
+* excellent optical follow me
+* optional gps beacon for times when optical follow me fails
+
+DJI Mavic Air $800
+* hand gestures: yes
+
+DJI Mavic Mini $400
+* omni-directional obstacle avoidance: no
+* follow me: no
+
+Echine 52 max $150
+* follow me: yes
+* FPV: yes
+
+C-me GPS Follow Me Folding Selfie Drone ฿2,570
+* follow me: gps
+* point to me
+* 360 degree pan (rotate)
+* return to home
+* landing
+* range 20 meters
+
+JINXINGDA JXD 528 ฿2338
+* follow me: gps
+
+HJ38
+
