@@ -3,7 +3,7 @@ photo of billiards table
 1. identify balls, pockets, rails
 2. re-project to perfect rectangle
 
-billiards-playing robot, with drone for eyes
+billiards-playing robot, with drone for eyes<br/>
     drone launches from robot, parks above the center of the table
 
 step 1, drone and laptop
