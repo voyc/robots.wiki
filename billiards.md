@@ -7,21 +7,25 @@ billiards-playing robot, with drone for eyes
     drone launches from robot, parks above the center of the table
 
 step 1, drone and laptop
-    draw table on laptop, by tracing edges from the camera
-    interpolate for camera angle to get rectangular table
-    allow for drift if the camera moves
-    identify balls and pockets
-    draw lines between cue ball, object ball, pocket
-    do for each object ball
-    choose the most obtuse angle
+*   draw table on laptop, by tracing edges from the camera
+*  interpolate for camera angle to get rectangular table
+*  allow for drift if the camera moves
+*  identify balls and pockets
+*  draw lines between cue ball, object ball, pocket
+*  do for each object ball
+*  choose the most obtuse angle
+
 step 2,
-    identify the cue, signal when it is aimed correctly
+*  identify the cue, signal when it is aimed correctly
+
 step 3
-    build robot that can shoot a que stroke
-    move in a rectangle around the table
-    retract wheels and drop into solid stance
-    gently place a hand on the table
-    fine-tune the aim based on drone video
-    deliver a straight stroke at specified speed
+*  build robot that can shoot a que stroke
+*  move in a rectangle around the table
+*  retract wheels and drop into solid stance
+*  gently place a hand on the table
+*  fine-tune the aim based on drone video
+*  deliver a straight stroke at specified speed
+
 step 4
-    add strategy, speed, position of balls after the shot, plan three shots ahead
+*  add strategy, speed, position of balls after the shot, plan three shots ahead
+
