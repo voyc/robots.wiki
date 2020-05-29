@@ -23,4 +23,9 @@ build 3 or 4 cars, spread along a track, maintaining distance between one anothe
 
 other kids with RC cars trying to cut in front and block the trams
 
+put a GPS on each tram
+* use a central controller to keep proper distance between trams
+* let anyone call up the webpage to see the trams on the map
+* showing next arrival time at each station
+
 
