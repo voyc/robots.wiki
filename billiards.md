@@ -32,3 +32,13 @@ step 4
 Library of photos of billiards tables in various stages of the game
 
 Software to detect rails, pockets, balls, cue ball, cue.
+
+AR billiards
+* Cameras detect cue and cue action
+* Detect balls, pocket, rails
+* Reproduce the table in the viewscreen
+* Draw ghostball and lines
+* Advise easiest shot
+* Advise proper aim and speed
+* Beep when aimed correctly
+* Negative feedback for tip right or left, backend right or left, too fast, too slow
