@@ -43,6 +43,7 @@ AR billiards
 * Beep when aimed correctly
 * Negative feedback for tip right or left, backend right or left, too fast, too slow
 
+## glossary
 Squirt - deflection on the cue ball when using side spin. Right English squirts to the left. Direction is fixed at the moment of the cue strike.  Degree of squirt depends on the flex of the cue.  A stiff expensive cue can have minimal squirt.
 
 Swerve - after squirt, cue ball swerves back the other way. Degree of swerve increased by elevating the back of the cue.  The point along the shot line where swerve begins depends on pace, and also on the cloth.  More pace, the farther along before the swerve begins. With enough pace, swerve is eliminated.
