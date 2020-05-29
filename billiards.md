@@ -43,10 +43,12 @@ AR billiards
 * Beep when aimed correctly
 * Negative feedback for tip right or left, backend right or left, too fast, too slow
 
-## glossary
-Squirt - deflection on the cue ball when using side spin. Right English squirts to the left. Direction is fixed at the moment of the cue strike.  Degree of squirt depends on the flex of the cue.  A stiff expensive cue can have minimal squirt.
+## Physics
+### side-spin, "english"
 
-Swerve - after squirt, cue ball swerves back the other way. Degree of swerve increased by elevating the back of the cue.  The point along the shot line where swerve begins depends on pace, and also on the cloth.  More pace, the farther along before the swerve begins. With enough pace, swerve is eliminated.
+**Squirt** - deflection on the cue ball when using side spin. Right English squirts to the left. Direction is fixed at the moment of the cue strike.  Degree of squirt depends on the flex of the cue.  A stiff expensive cue can have minimal squirt.
+
+**Swerve** - after squirt, cue ball swerves back the other way. Degree of swerve increased by elevating the back of the cue.  The point along the shot line where swerve begins depends on pace, and also on the cloth.  More pace, the farther along before the swerve begins. With enough pace, swerve is eliminated.
 
 Ergo. Hit on the right
 Fast pace, QB goes to the left (squirt > swerve)
@@ -54,19 +56,20 @@ Slow pace, QB goes to the right (swerve > squirt)
 
 There is a pace at which the QB squirts to the left but bounces off the rail back to the cue tip.
 
-Back-hand English cancels squirt, depending on cue's pivot length.
+**Back-hand English** - cancels squirt, depending on cue's pivot length.
 https://youtu.be/5T3ai0SM1aw
 
-Throw - deflection on the object ball
-Cut-induced throw - 
-Spin-induced throw - 
+**Throw** - deflection on the object ball
+two types:
+* Cut-induced throw - 
+* Spin-induced throw - 
 
 The cue ball clings to the object ball for a fraction of a second throwing it off the line.
 
-Chalk mark on the cue ball at point of contact increases throw.
+Chalk mark on the cue ball at point of contact increases throw.<br/>
 Spit on the cue ball at point of contact decreases throw.
 
-"Gearing" outside English is the amount of outside English that exactly compensates for the throw.
+**Gearing** is the amount of outside English that exactly compensates for the throw.
 
 At wider angles (greater than 20°) increased speed reduces the amount of throw.
 
