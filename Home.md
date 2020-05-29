@@ -7,3 +7,5 @@ Welcome to the robots wiki!
 [[billiards]]
 
 [[drones]]
+
+[[components]]
