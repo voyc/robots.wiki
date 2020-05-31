@@ -19,10 +19,12 @@ TX Companion software runs on a PC. You can plug your radio transmitter into you
 
 Setup model.  Can fly multiple aircraft with one controller.  Setup a model for each drone.
 
+## Flight Controller Firmware
 Firmware to flash on to the flight controller, using a PC.
 * Betaflight - for racing
 * inav - for autonomous flight
 
+inav configurator software runs on PC, Mac, or Linux.  Allows you to flash the flight controller and then change the settings.
 
 ## UART
 A serial port, similar to USB port on a laptop
