@@ -6,8 +6,8 @@ Welcome to the robots wiki!
 
 [[billiards]]
 
-[[drones]]
-
-[[batteries]]
-
 [[components]]
+
+* [[drones]]
+
+* [[batteries]]
