@@ -1,6 +1,31 @@
+GitHub drones
+Joshua Bardwell
+
+## Drone Components
+* body or frame, usually made of carbon fiber
+* 4 motors and 4 props
+* 4 motor controllers, required by all DC brushless motors
+* ESC
+* flight controller
+* radio receiver, with antenna
+* GPS module
+
+## Radio Transmitter
+Jumper T16 multiprotocol radio transmitter.
+
+Open TX - the software OS that runs on the radio transmitter.
+
+TX Companion software runs on a PC. You can plug your radio transmitter into your PC and change settings from the PC.
+
+Setup model.  Can fly multiple aircraft with one controller.  Setup a model for each drone.
+
+Firmware to flash on to the flight controller, using a PC.
+* Betaflight - for racing
+* inav - for autonomous flight
 
 
-UART - a port, similar to USB port on a laptop
+## UART
+A serial port, similar to USB port on a laptop
 
 The flight controller has multiple UARTs.  The pins of a UART can be a jack, or solder pads, or both.
 
