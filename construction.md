@@ -6,3 +6,11 @@ The flight controller has multiple UARTs.  The pins of a UART can be a jack, or 
 
 We use the UARTs to connect the GPS module, the radio receiver, and other components.
 
+The UART is a serial port.  It has 5 pins: 
+* power, 
+* GND - ground, 
+*  ?, 
+* TX - transmit
+* RX - receive
+
+TX on the periperal connects to RX on the host, and vice-versa.
