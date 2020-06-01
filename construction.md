@@ -1,5 +1,5 @@
-GitHub drones
-Joshua Bardwell
+
+Joshua Bardwell, YouTube FPV drone builder
 
 ## Drone Components
 * body or frame, usually made of carbon fiber
@@ -41,3 +41,8 @@ The UART is a serial port.  It has 5 pins:
 * RX - receive
 
 TX on the periperal connects to RX on the host, and vice-versa.
+
+GCS ground control station
+
+What is the difference between GCS and RC transmitter?  
+
