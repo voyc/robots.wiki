@@ -8,7 +8,13 @@ Joshua Bardwell, YouTube FPV drone builder
 * ESC
 * flight controller
 * radio receiver, with antenna
-* GPS module
+* GPS module, with antenna, optional compass aka magnometer
+* video transmitter, with antenna
+
+## flight controller sensors
+* Alimeter
+* Accelerometer
+* Gyroscope ?
 
 ## Radio Transmitter
 Jumper T16 multiprotocol radio transmitter.
