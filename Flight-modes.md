@@ -22,5 +22,7 @@ Landing
 
 Follow me
 
+Obstacle avoidance
+
 GPS vs optical
 
