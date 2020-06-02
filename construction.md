@@ -16,6 +16,13 @@ Joshua Bardwell, YouTube FPV drone builder
 * Accelerometer
 * Gyroscope ?
 
+Note.  There may be two compass/magnetometers, one on the flight controller, and another on the GPS. You must configure the fc, the fc firmware, and inav, so that everyone knows which compass we're using.
+
+The GPS is installed on the top of the vehicle so it's antenna is open to the satellites.
+
+The compass/magnetometer must be installed at a distance from metal and electronics which can interfere with it's operation.
+
+
 ## Radio Transmitter
 Jumper T16 multiprotocol radio transmitter.
 
