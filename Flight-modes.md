@@ -12,7 +12,7 @@ Autonomous
 
 Orbit
 
-Waypoint
+Waypoint, mission
 
 RTH return to home
 
