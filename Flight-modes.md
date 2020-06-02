@@ -14,7 +14,7 @@ Orbit
 
 Waypoint
 
-Return to home
+RTH return to home
 
 take-off
 
