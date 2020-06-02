@@ -8,7 +8,7 @@ Acrobatic
 
 Autonomous
 
-Hold
+3D Hold, GPS plus barometer/altimeter
 
 Orbit
 
