@@ -26,3 +26,5 @@ Obstacle avoidance
 
 GPS vs optical
 
+optical flow - one down-facing camera, used to hold steady position when GPS not available
+
