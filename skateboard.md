@@ -24,5 +24,25 @@ step 1, use an off the rack jetson nano vehicle
 *    establish comm between vehicle and drone
 *    build indoor courses with cones
 
+Photos of Cones and vehicle
+Detect with camera and Jetson
+Camera feed from drone to Jetson
+Identify the course
+Reference each frame
+Draw angles among cones
+Plot course
+
+Jetson control drone
+Fly the course
+Keep overhead
+
+Jetson control skateboard
+Run the course
+
+Web interface to Jetson
+What is WiFi range?
+(Phone controlled drones use wifi)
+
+
 
 
