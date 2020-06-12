@@ -77,15 +77,5 @@ How can we get that feed to the Jetson?
 https://youtu.be/7ukDKVHnac4
 Transistor
 
-### Hello AI World Tutorial from NVIDIA
-Jetpack object detection
-https://youtu.be/bcM5AQSAzUY
-
-Vision primitives, such as 
-* imageNet for image recognition, 
-* detectNet for object localization, and 
-* segNet for semantic segmentation, 
-inherit from the shared tensorNet object. Examples are provided for streaming from live camera feed and pr
-
 
 
