@@ -1,5 +1,26 @@
+# Autonomous Skateboard
 
-Electric skateboard - vehicle design.
+## State of the Art
+As of June 2020, a youtube search reveals only one project involving a robot or autonomous skateboard.
+* https://www.youtube.com/watch?v=LEmKBrcBGcM
+This involves weight distribution to "pump" a skateboard in a small half-pipe. No steering.
+
+## Physics
+* steer - tilt the board right or left to twist the trucks
+* lean - the faster the speed, the more the rider must lean into the turn
+
+## Intelligence
+* run a course - steer around traffic cones, accelerate to maximum possible speed
+
+## Vehicle design
+* Jetson Nano mounted on skateboard
+* one electric hub motor on the skateboard for forward and backward acceleration
+* two linear servos distributing a weight side-to-side for steering
+* one downward-facing camera drone connected to the Jetson via wifi
+* batteries for the drone, the hub motor, the linear servos, and the Jetson
+* the Jetson plots the course and steers the skateboard and drone around the course
+* a web interface to the Jetson allows humans to stop and start the vehicle 
+* a smart-phone wifi hotspot, the Jetson and drone connect to the hotspot
 
 Step 1. RC, forward, stop, right, left
 
