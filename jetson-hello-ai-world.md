@@ -9,10 +9,14 @@ inherit from the shared tensorNet object. Examples are provided for streaming fr
 https://youtu.be/bcM5AQSAzUY
 26 minute video tutorial, walking through the following steps
 
-Build from source, detailed here:
+0:00 Setup the Jetson Nano.
+
+2:31 Build from source, detailed here:
 https://github.com/dusty-nv/jetson-inference/blob/master/docs/building-repo-2.md
 
 7:08 Run some photos thru image classification.
+$ ./detectnet-console.py images/peds_0 output_0.jpg
+
 
 
 
