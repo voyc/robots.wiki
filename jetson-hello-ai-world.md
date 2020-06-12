@@ -12,7 +12,7 @@ https://youtu.be/bcM5AQSAzUY
 Build from source, detailed here:
 https://github.com/dusty-nv/jetson-inference/blob/master/docs/building-repo-2.md
 
-Run some photos thru image classification.
+7:08 Run some photos thru image classification.
 
 
 
