@@ -18,7 +18,4 @@ https://github.com/dusty-nv/jetson-inference/blob/master/docs/building-repo-2.md
 $ ./detectnet-console.py images/peds_0 output_0.jpg
 
 12:10 Coding your own object recognition program
-
-
-
-
+$ mkdir ~/skateboard
