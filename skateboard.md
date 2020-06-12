@@ -53,6 +53,12 @@ What is WiFi range?
 Cheap drones send camera feed to phone
 How can we get that feed to the Jetson?
 
+https://youtu.be/7ukDKVHnac4
+Transistor
+
+Jetpack object detection
+https://youtu.be/bcM5AQSAzUY
+
 
 
 
