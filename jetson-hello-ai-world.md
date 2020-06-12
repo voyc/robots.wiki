@@ -9,6 +9,10 @@ inherit from the shared tensorNet object. Examples are provided for streaming fr
 https://youtu.be/bcM5AQSAzUY
 26 minute video tutorial, walking through the following steps
 
-Build from source
+Build from source, detailed here:
 https://github.com/dusty-nv/jetson-inference/blob/master/docs/building-repo-2.md
+
+Run some photos thru image classification.
+
+
 
