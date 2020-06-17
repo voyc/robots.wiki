@@ -5,3 +5,17 @@ Recommended 10s2p or 10s3p
 
 5,000 milliamp hours
 180 watt hours
+
+nickel
+hydride
+cadmium
+lithium
+lithium-ion
+lithium-polymer
+lead acid
+cobalt
+zinc
+manganese
+
+Story of Electric Vehicle Batteries
+https://www.youtube.com/watch?v=3pz5LxiEndA
