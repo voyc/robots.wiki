@@ -15,11 +15,14 @@ DJI Mavic Mini $400
 * omni-directional obstacle avoidance: no
 * follow me: no
 
-Echine 52 max $150
+Potensic D58, FPV Drone with 1080P Camera, 5G WiFi HD. $200
+
+Eachine 52 max $150
 * follow me: yes
 * FPV: yes
 
 C-me GPS Follow Me Folding Selfie Drone ฿2,570
+* 2 years old
 * follow me: gps
 * point to me
 * 360 degree pan (rotate)
