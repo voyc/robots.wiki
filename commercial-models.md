@@ -35,6 +35,9 @@ JINXINGDA JXD 528 ฿2338
 
 HJ38
 
+Ryze Tello $99
+
+
 ## FPV
 Mr Steel recommends:
 * controller: TBS Team Black Sheep
