@@ -5,7 +5,7 @@
     * Wifi
     * Two-way
     * Telemetry
-* Down-facing camera
+* optical flow sensor, Down-facing camera
 * Video transmitter (wifi?)
 * Indoor, small
 
