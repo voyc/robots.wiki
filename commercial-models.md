@@ -32,9 +32,11 @@ JINXINGDA JXD 528 ฿2338
 
 HJ38
 
-Mr Steel recommends fpv:
+## FPV
+Mr Steel recommends:
 controller: TBS Team Black Sheep
 Simulator: velocidrone
+Goggles: ?
 Drones:
 NewBeeDrone AcroBee Pro brushless small quad
 Beta 65 hd
