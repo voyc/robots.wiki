@@ -34,12 +34,12 @@ HJ38
 
 ## FPV
 Mr Steel recommends:
-controller: TBS Team Black Sheep
-Simulator: velocidrone
-Goggles: ?
-Drones:
-NewBeeDrone AcroBee Pro brushless small quad
-Beta 65 hd
-Beta 85x fpv
-Beta 95 (steel's fav)
+* controller: TBS Team Black Sheep
+* Simulator: velocidrone
+* Goggles: ?
+* Drones, brushless:
+  * NewBeeDrone AcroBee Pro
+  * Beta 65 hd
+  * Beta 85x fpv
+  * Beta 95 (steel's fav)
  
