@@ -23,7 +23,7 @@ Eachine 52 max $150
 
 C-me GPS Follow Me Folding Selfie Drone ฿2,570
 * 2 years old
-* follow me: gps
+* follow me: gps, no sensors
 * point to me
 * 360 degree pan (rotate)
 * return to home
