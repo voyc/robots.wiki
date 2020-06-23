@@ -43,9 +43,21 @@ Mr Steel recommends:
 * controller: TBS Team Black Sheep
 * Simulator: velocidrone
 * Goggles: ?
-* Drones, brushless:
+* Drones, brushless, small:
   * NewBeeDrone AcroBee Pro
   * Beta 65 hd
   * Beta 85x fpv
   * Beta 95 (steel's fav)
- 
+* when ready to get serious, you will build your own 5-inch drone
+
+### Tiny Whoop
+Jesse P., Fort Collins, Co.
+
+### Team Black Sheep
+
+### NewBeeDrone
+
+### Beta
+
+All of these tiny drones use a top-mounted forward-facing camera.
+
