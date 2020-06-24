@@ -39,7 +39,9 @@ Ryze Tello $99
 
 
 ## FPV
-Mr Steel recommends:
+
+### Mr Steel 
+recommended for beginners:
 * controller: TBS Team Black Sheep
 * Simulator: velocidrone
 * Goggles: ?
@@ -49,11 +51,15 @@ Mr Steel recommends:
   * Beta 85x fpv
   * Beta 95 (steel's fav)
 * when ready to get serious, you will build your own 5-inch drone
+* Ethix, brand name
+* branded products with TBS and Beta
 
 ### Tiny Whoop
 Jesse P., Fort Collins, Co.
 
 ### Team Black Sheep
+* Tiny Whoop Nano (partnership)
+* Crossfire, RC TX RX
 
 ### NewBeeDrone
 
