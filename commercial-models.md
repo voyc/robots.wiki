@@ -4,7 +4,7 @@ DJI Inspire 2 $3000
 DJI Mavic 2 Pro $1750
 * omni-directional obstacle avoidance: yes
 
-Skydio 2 $999
+Skydio 2 (Parrot) $999
 * excellent optical follow me
 * optional gps beacon for times when optical follow me fails
 
