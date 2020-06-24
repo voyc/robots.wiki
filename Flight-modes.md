@@ -1,30 +1,43 @@
-Manual
+A hard-core FPV pilot will eschew any kind of autonomous flight control, demanding total control of the aircraft, focusing on light weight, manueverability, sensitive controls.  Although sometimes light weight is sacrificed for a heavier GoPro camera.
 
-FPV first person view. Manual flight by viewing a video feed from a forward-facing camera on the drone, usually in a headset.
+The outdoor athlete wants a fully autonomous drone that can replace a professional camera crew so he can focus on his sport.
+
+FPV
+* FPV first person view. Manual flight by viewing a video feed from a forward-facing camera on the drone, usually in a headset.
 
 Stabilized
+* Angles, prevent flip
+* Horizon, when sticks centered, stay level
+* Acrobatic, no stabilization
 
-Acrobatic
-
-Autonomous
-
-3D Hold, GPS plus barometer/altimeter
-
-Orbit
-
-Waypoint, mission
-
-RTH return to home
+Hover
+* Hold height, hold altitude
+* Hold position
+  * GPS
+  * Optical flow, Down-facing camera/sensor
+* 3D hold, both height and position
 
 take-off
 
 Landing
 
+RTH return to home
+
 Follow me
+* Keep camera aimed at subject and stay within proximity of subject
+* Methods
+  * GPS beacon or phone on the subject, cheap, less accurate "selfie" drone
+  * Camera and object detection, high-end "autonomous" drone used by outdoor athletes
+* Maneuvers
+  * Orbit, circle 360° around subject
+  * Spiral 360° away from or towards subject
+  * Cable, fly a straight line overhead keeping camera aimed at subject
+  * Rocket, shoot straight up away from subject
+
+Waypoint, mission
+* Pre-programed flight-path of GPS coordinates
 
 Obstacle avoidance
-
-GPS vs optical
-
-optical flow - one down-facing camera, used to hold steady position when GPS not available
+* Multiple camera/sensors plus object detection to alter course around obstacles
+* Used during all autonomous modes and manuevers and sometimes even during FPV flight
 
