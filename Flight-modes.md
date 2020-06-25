@@ -1,4 +1,4 @@
-A hard-core FPV pilot will eschew any kind of autonomous flight control, demanding total control of the aircraft, focusing on light weight, manueverability, sensitive controls.  Although sometimes light weight is sacrificed for a heavier GoPro camera.
+A hard-core FPV pilot will eschew any kind of autonomous flight control, demanding full manual control of the aircraft, focusing on light weight, manueverability, and sensitivity.  Though sometimes light weight is sacrificed for a heavier GoPro camera.
 
 The outdoor athlete wants a fully autonomous drone that can replace a professional camera crew so he can focus on his sport.
 
@@ -6,7 +6,7 @@ FPV
 * FPV first person view. Manual flight by viewing a video feed from a forward-facing camera on the drone, usually in a headset.
 
 Stabilized
-* Angles, prevent flip
+* Angles, pitch and roll angle limits,  prevent flip
 * Horizon, when sticks centered, stay level
 * Acrobatic, no stabilization
 
