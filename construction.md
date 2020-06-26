@@ -81,7 +81,7 @@ Antenna connector.
 
 * mmcx, stronger but bigger and inflexible. Takes up space on frame.
 
-* SMA. Biggest. For bigger long range antenna.
+* SMA. Biggest. For bigger long range antenna. Looks like coax, with center pin.
 
 Wiring connector.  From FC or camera. Plug or solder pads.
 
@@ -98,11 +98,18 @@ Smart audio or tram protocol. Allows you to change the channel from your RC. Wit
 
 Antenna.
 * Dipole. Small, common.
-* Cloverleaf. Longer range.
 * Right-hand circular polarized. Pagoda or AX2. Longest range. Requires bigger SMA connector or adapter.
+* Cloverleaf. One type of right hand circular polarized.
+* Omni vs directional.
 
 Recommended.
 Matek Sys. https://m.youtube.com/watch?v=0AKBNyJ4dTg
 
 ### vrx
 
+Diversity.  Use two receivers and let a microprocessor flip back and forth to the one with the best signal at any moment. Often one receiver will have an omni-directional antenna and the other will have a uni-directional antenna.
+
+### Video transmission.
+* Camera, transmitter, antenna on the drone.
+* Antenna, receiver, display on a ground control station (GCS) or a pair of goggles.
+* Frequencies. Most common: 5.8 GHz. Divided into bands and channels, eight channels per band. 
