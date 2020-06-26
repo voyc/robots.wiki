@@ -113,3 +113,10 @@ Diversity.  Use two receivers and let a microprocessor flip back and forth to th
 * Camera, transmitter, antenna on the drone.
 * Antenna, receiver, display on a ground control station (GCS) or a pair of goggles.
 * Frequencies. Most common: 5.8 GHz. Divided into bands and channels, eight channels per band. 
+* RF radio frequency.
+* Video formats ?
+* Compression ?
+* Does every camera work with every display?
+
+
+
