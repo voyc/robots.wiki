@@ -59,3 +59,11 @@ GCS ground control station
 
 What is the difference between GCS and RC transmitter?  
 
+## video
+### camera
+PAL vs NTSC
+
+### vtx
+
+### vrx
+
