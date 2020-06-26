@@ -66,22 +66,24 @@ PAL vs NTSC
 ### vtx
 Mounting size
 
-Mounting hardware. Sticky tape.  Stack mountable.
+Mounting hardware. Sticky tape or stack mountable.
 
-They get hot.
+They get hot. Sometimes equipped with heat sensor and automatic shut-off.
 
 Input voltage capability.  5v or more. Wire to the battery correctly so as not to smoke the vtx with too much voltage.
 
 Power output in milliwatts. 25 to 800.  Lower can be better. For racing, lower power reduces interference.  In an area with trees, building, and obstacles, a "multipath" environment, the high power signal gets bounced around, interfering with itself. Otherwise greater power gives more range. Switchable (choose this) between 25 and 800.
 
-Connectors.
+Connectors: power, antenna, wiring.
 
-1. Antenna: 
-* uf.l, small and light but comes loose. Reinforce with tape or glue. Never run transmitter without antenna attached; it acts as resistor to drain the power load.
+Antenna connector.
+* uf.l, small and light but comes loose. Reinforce with glue, tape, zip ties. Never run transmitter without antenna attached; it acts as resistor to drain the power load.
 
 * mmcx, stronger but bigger and inflexible. Takes up space on frame.
 
-2. FC or camera. Plug or solder pads.
+Wiring connector.  From FC or camera. Plug or solder pads.
+
+Power connector. Take power from FC or direct from battery.
 
 Frequencies.
 * Band and channel. 8 channels per band.
@@ -91,6 +93,10 @@ Frequencies.
 * Race band. (Choose this) 8 channels, low to high, good separation, no interference. Numbered 1 thru 8 so you don't have to memorize frequencies.
 
 Smart audio or tram protocol. Allows you to change the channel from your RC. Without it the vtx will have button and LEDs.
+
+Antenna.
+* Dipole. Small, common.
+* Pagoda or AX2. Bigger, for longer range. Bigger connector or adapter.
 
 ### vrx
 
