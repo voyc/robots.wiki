@@ -64,6 +64,13 @@ What is the difference between GCS and RC transmitter?
 PAL vs NTSC
 
 ### vtx
+Mounting size
+
+Mounting hardware. Sticky tape.  Stack mountable.
+
+They get hot.
+
+
 
 ### vrx
 
