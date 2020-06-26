@@ -22,3 +22,9 @@ https://youtu.be/PrQYdr8GgLY
 
 OpenCV
 SciKit
+
+Real-time Image stitching
+Object detection 
+Navigation
+Controlling the aircraft
+
