@@ -119,6 +119,9 @@ Auto-Scan, an increasingly common feature on VRx units that allows the user to s
 * Antenna, receiver, display on a ground control station (GCS) or a pair of goggles.
 * Frequencies. Most common: 5.8 GHz. Divided into bands and channels, eight channels per band. 
 * RF radio frequency.
+* Analog. Most common. Compact, low cost. Real time, no latency, no compression or processing required.
+* Digital HD. Expensive processing required to bring latency down to acceptable levels.
+
 * Video formats ?
 * Compression ?
 * Does every camera work with every display?
