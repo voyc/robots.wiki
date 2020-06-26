@@ -61,7 +61,10 @@ What is the difference between GCS and RC transmitter?
 
 ## video
 ### camera
-PAL vs NTSC
+* CMOS or CCD
+* Complementary Metal Oxide Semiconductor (CMOS) most common.
+* Charge Coupled Device (CCD). More expensive, greater power consumption, higher quality image.
+* PAL vs NTSC
 
 ### vtx
 Mounting size
@@ -108,6 +111,8 @@ Matek Sys. https://m.youtube.com/watch?v=0AKBNyJ4dTg
 ### vrx
 
 Diversity.  Use two receivers and let a microprocessor flip back and forth to the one with the best signal at any moment. Often one receiver will have an omni-directional antenna and the other will have a uni-directional antenna.
+
+Auto-Scan, an increasingly common feature on VRx units that allows the user to scan through available channels to find ones that are in use.
 
 ### Video transmission.
 * Camera, transmitter, antenna on the drone.
