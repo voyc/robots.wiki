@@ -17,4 +17,6 @@ Taranis RC which runs
 OpenTX firmware which embeds
 LUA scripting language
 
+Camera, TX, RX bought separately, used together:
+https://youtu.be/PrQYdr8GgLY
 
