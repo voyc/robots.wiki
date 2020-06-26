@@ -12,8 +12,9 @@ dronekit
 
 https://www.jetsonhacks.com/2016/04/11/gtc-2016-flying-robot-demo/
 
+FrSky makes
+Taranis RC which runs 
+OpenTX firmware which embeds
+LUA scripting language
 
-Taranis RC
-LUA script, LUA language
-OpenTX
 
