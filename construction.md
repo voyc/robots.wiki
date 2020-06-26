@@ -81,6 +81,8 @@ Antenna connector.
 
 * mmcx, stronger but bigger and inflexible. Takes up space on frame.
 
+* SMA. Biggest. For bigger long range antenna.
+
 Wiring connector.  From FC or camera. Plug or solder pads.
 
 Power connector. Take power from FC or direct from battery.
@@ -96,7 +98,11 @@ Smart audio or tram protocol. Allows you to change the channel from your RC. Wit
 
 Antenna.
 * Dipole. Small, common.
-* Pagoda or AX2. Bigger, for longer range. Bigger connector or adapter.
+* Cloverleaf. Longer range.
+* Right-hand circular polarized. Pagoda or AX2. Longest range. Requires bigger SMA connector or adapter.
+
+Recommended.
+Matek Sys. https://m.youtube.com/watch?v=0AKBNyJ4dTg
 
 ### vrx
 
