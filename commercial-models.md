@@ -35,8 +35,13 @@ JINXINGDA JXD 528 ฿2338
 
 HJ38
 
+## educational
+
 Ryze Tello $99
 
+Parrot AR
+
+Parrot Mambo
 
 ## FPV
 
