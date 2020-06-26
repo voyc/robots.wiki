@@ -80,3 +80,5 @@ All of these tiny drones use a top-mounted forward-facing camera.
 ### Horizon Hobby
 Blade Inductrix
 * Small drone, compared to whoop
+
+### Rotor Riot
