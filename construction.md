@@ -70,7 +70,9 @@ Mounting hardware. Sticky tape.  Stack mountable.
 
 They get hot.
 
+Input voltage capability.  5v or more. Wire to the battery correctly so as not to smoke the vtx with too much voltage.
 
+Power output in milliwatts. 25 to 800.  Lower can be better. For racing, lower power reduces interference.  In an area with trees, building, and obstacles, a "multipath" environment, the high power signal gets bounced around, interfering with itself.
 
 ### vrx
 
