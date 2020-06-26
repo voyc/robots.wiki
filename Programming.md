@@ -20,3 +20,5 @@ LUA scripting language
 Camera, TX, RX bought separately, used together:
 https://youtu.be/PrQYdr8GgLY
 
+OpenCV
+SciKit
