@@ -17,10 +17,8 @@ Taranis RC which runs
 OpenTX firmware which embeds
 LUA scripting language
 
-Camera, TX, RX bought separately, used together:
-https://youtu.be/PrQYdr8GgLY
+OpenCV, computer vision, 2500 algorithms, mostly non-neural-net
 
-OpenCV
 SciKit
 
 Real-time Image stitching
