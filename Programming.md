@@ -36,3 +36,5 @@ Parrot
 * Freeflight, Android app to pilot your drone from your phone
 
 Gazebo, open source robotics simulator
+
+ArduPilot, open source autopilot software for any kind of vehicle
