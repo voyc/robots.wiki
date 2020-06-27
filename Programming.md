@@ -33,5 +33,6 @@ Parrot
 * OLYMPE, python SDK for drone and simulator
 * SPHINX, simulator based on Gazebo engine
 * 3D Model, a blender model of the ANAFI drone
+* Freeflight, Android app to pilot your drone from your phone
 
 Gazebo, open source robotics simulator
