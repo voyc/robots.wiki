@@ -12,7 +12,18 @@ Prop size
 Frame size
 Miniquad, microquad
 Indoor/outdoor
+Foldable pocket
 
+Use
+Outdoor athlete
+Sports videographer
+Cinematography
+Industrial
+Military
+Delivery/transport
+Search and rescue
+
+Made possible by the Advent of microcontrollers intelligent enough to control multiple vertical motors and light enough to fly.
 
 DJI Inspire 2 $3000
 * no camera, use your own camera and lenses
