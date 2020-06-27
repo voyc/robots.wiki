@@ -19,6 +19,8 @@ Hover
 
 take-off
 
+Toss to launch
+
 Landing
 
 RTH return to home
