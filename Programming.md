@@ -27,3 +27,9 @@ Object detection
 Navigation
 Controlling the aircraft
 
+Parrot
+* Ground SDK Mobile, iOS or Android
+* PDrAW, video player pipeline
+* OLYMPE, python SDK for drone and simulator
+SPHINX, simulator based on Gazebo engine
+* 3D Model, a blender model of the on the ANAFI drone
