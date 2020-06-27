@@ -1,3 +1,19 @@
+# Quadcopters under $1000
+
+Follow me
+FPV
+Educational
+
+Sensors
+Comms
+
+Size
+Prop size
+Frame size
+Miniquad, microquad
+Indoor/outdoor
+
+
 DJI Inspire 2 $3000
 * no camera, use your own camera and lenses
 
