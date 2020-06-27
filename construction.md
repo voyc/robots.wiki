@@ -66,6 +66,8 @@ What is the difference between GCS and RC transmitter?
 * Charge Coupled Device (CCD). More expensive, greater power consumption, higher quality image.
 * PAL vs NTSC
 
+Camera vs sensor.  Camera includes a sensor plus image processing hardware/software. That's why a sensor image is black and white; the color correction is image processing that happens in the camera.
+
 ### vtx
 Mounting size
 
