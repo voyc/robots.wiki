@@ -38,3 +38,5 @@ Parrot
 Gazebo, open source robotics simulator
 
 ArduPilot, open source autopilot software for any kind of vehicle
+
+MAVLink, micro aerial vehicle link, MAVLink is a very lightweight messaging protocol for communicating with drones (and between onboard drone components). MAVLink follows a modern hybrid publish-subscribe and point-to-point design pattern:
