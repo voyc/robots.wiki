@@ -19,7 +19,8 @@ LUA scripting language
 
 OpenCV, computer vision, 2500 algorithms, mostly non-neural-net
 
-SciKit
+SciKit, a python library, the name stems from the notion that it is a "SciKit" (SciPy Toolkit), a separately-developed and distributed third-party extension to SciPy.  
+features various classification, regression and clustering algorithms including support vector machines, random forests, gradient boosting, k-means and DBSCAN.
 
 Real-time Image stitching
 Object detection 
