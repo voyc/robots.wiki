@@ -35,7 +35,7 @@ Skydio 2 (Parrot?) $999
 * excellent optical follow me
 * optional gps beacon for times when optical follow me fails
 
-Parrot ANAFI
+Parrot ANAFI, 4K HDR camera drone
 
 DJI Mavic Air $800
 * hand gestures: yes
