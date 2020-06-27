@@ -44,3 +44,6 @@ MAVLink, micro aerial vehicle link
 * follows a modern hybrid publish-subscribe and point-to-point design pattern.
 * runs on numerous microcontrollers/operating systems (including ARM7, ATMega, dsPic, STM32 and Windows, Linux, MacOS, Android and iOS).
 * Allows up to 255 concurrent systems on the network (vehicles, ground stations, etc.)
+
+Tello, demo with reading the camera, object detect, and fly the drone, in python.
+https://m.youtube.com/watch?v=vDOkUHNdmKs
