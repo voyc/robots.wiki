@@ -126,5 +126,7 @@ Auto-Scan, an increasingly common feature on VRx units that allows the user to s
 * Compression ?
 * Does every camera work with every display?
 
+Camera, TX, RX bought separately, used together:
+https://youtu.be/PrQYdr8GgLY
 
 
