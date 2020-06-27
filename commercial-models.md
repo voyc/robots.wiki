@@ -67,6 +67,7 @@ HJ38
 ## educational
 
 Ryze Tello $99
+* WiFi comm
 
 Parrot AR
 
