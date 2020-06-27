@@ -43,6 +43,8 @@ Parrot AR
 
 Parrot Mambo
 
+Parrot Bebop
+
 ## FPV
 
 ### Mr Steel 
