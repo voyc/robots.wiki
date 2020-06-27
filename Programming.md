@@ -40,7 +40,7 @@ Gazebo, open source robotics simulator
 ArduPilot, open source autopilot software for any kind of vehicle
 
 MAVLink, micro aerial vehicle link
-* lightweight messaging protocol for communicating with drones. Enables both offboard and onboard communications (e.g. between a GCS and drone, and between drone autopilot and MAVLink enabled drone camera).
+* lightweight open source messaging protocol for communicating with drones. Enables both offboard and onboard communications (e.g. between a GCS and drone, and between drone autopilot and MAVLink enabled drone camera).
 * follows a modern hybrid publish-subscribe and point-to-point design pattern.
 * runs on numerous microcontrollers/operating systems (including ARM7, ATMega, dsPic, STM32 and Windows, Linux, MacOS, Android and iOS).
 * Allows up to 255 concurrent systems on the network (vehicles, ground stations, etc.)
