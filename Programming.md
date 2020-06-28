@@ -1,5 +1,10 @@
 How do you fly a drone from a program?
 
+Onboard, in the FC or an attached microcomputer.
+
+Offboard, from a computer on the ground.
+
+
 inav firmware on the fc.  Does it have an API?
 
 Arduino outputs PWM codes.  What kind of codes does the radio controller transmit?
