@@ -61,8 +61,9 @@ https://m.youtube.com/watch?v=vDOkUHNdmKs
 * CoDrone Pro, $180, comes with RC and Arduino-"compatible" board, code in python on an Arduino
 
 ## Dronecode, a Linux Foundation non-profit.
-* PX4, open source flight control software
-* MAVLink, micro air vehicle communication protocol
-* QGroundControl, for Android, iOS, Windows, Mac, Linux.
+* PX4 Autopilot, open source flight control software
+* MAVLink, micro air vehicle communication protocol, open source
+* MAVSDK, open source MAVLink library with APIs for C++, Swift, and Python.
+* QGroundControl, open source GCS for Android, iOS, Windows, Mac, Linux.
 
 
