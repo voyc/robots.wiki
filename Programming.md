@@ -60,4 +60,9 @@ https://m.youtube.com/watch?v=vDOkUHNdmKs
 * CoDrone Lite, $130, comes with BLE board, code in Snap language
 * CoDrone Pro, $180, comes with RC and Arduino-"compatible" board, code in python on an Arduino
 
-PX4 is hosted by Dronecode, a Linux Foundation non-profit.
+## Dronecode, a Linux Foundation non-profit.
+* PX4, open source flight control software
+* MAVLink, micro air vehicle communication protocol
+* QGroundControl, for Android, iOS, Windows, Mac, Linux.
+
+
