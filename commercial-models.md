@@ -72,6 +72,7 @@ Ryze Tello $99
 * Control with smartphone
 * Intel chip onboard
 * Forward-facing camera
+* Program with Scratch or with SDK
 
 Parrot AR
 
