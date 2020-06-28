@@ -53,9 +53,11 @@ MAVLink, micro aerial vehicle link
 Tello, demo with reading the camera, object detect, and fly the drone, in python.
 https://m.youtube.com/watch?v=vDOkUHNdmKs
 
-#CoDrone
-* As in "code drone", from RoboLink, an educational product designed to teach children to write code.
+## CoDrone
+* As in "code drone", from RoboLink, an educational drone designed to teach children to write code, no camera.
 * CoDrone, 
 * CoDrone Mini, $80, comes with RC, program in Blocky language
 * CoDrone Lite, $130, comes with BLE board, code in Snap language
-* CoDrone Pro, $180, code in python on an Arduino, comes with RC and Arduino-"compatible" board
+* CoDrone Pro, $180, comes with RC and Arduino-"compatible" board, code in python on an Arduino
+
+PX4 is hosted by Dronecode, a Linux Foundation non-profit.
