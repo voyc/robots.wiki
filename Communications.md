@@ -19,9 +19,11 @@ Telemetry (uav to ground)
 
 RF radio frequency
 * long range, up to 50 miles
+* 5.8GHz
 
 WiFi
 * short range, up to 100 meters
+* 802.11
 
 BT Bluetooth
 * no range, ignore this
