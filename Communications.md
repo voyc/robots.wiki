@@ -1,7 +1,7 @@
 
 https://www.911security.com/learn/airspace-security/drone-fundamentals/drone-communication-data-link
 
-Three groups of data
+## Three groups of data
 
 Control (ground to uav)
 * Fly (ala joysticks): throttle, yaw, pitch, roll
@@ -15,7 +15,7 @@ Telemetry (uav to ground)
 * Sensor readings: GPS, compass, altimeter, speed, orientation
 * Battery charge level
 
-Three transmission types
+## Three transmission types
 
 RF radio frequency
 * long range, up to 50 miles
