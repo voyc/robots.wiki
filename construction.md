@@ -11,10 +11,12 @@ Joshua Bardwell, YouTube FPV drone builder
 * GPS module, with antenna, optional compass aka magnometer
 * video transmitter, with antenna
 
-## flight controller sensors
-* Alimeter
-* Accelerometer
-* Gyroscope ?
+## sensors
+* GPS
+* Magnometer/compass
+* Barometer/Alimeter, detects height above sea-level
+* Accelerometer, detects linear motion along an axis (x,y,z)
+* Gyroscope, detects rotational motion around an axis (x,y,z)
 
 Note.  There may be two compass/magnetometers, one on the flight controller, and another on the GPS. You must configure the fc, the fc firmware, and inav, so that everyone knows which compass we're using.
 
