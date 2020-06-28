@@ -67,7 +67,11 @@ HJ38
 ## educational
 
 Ryze Tello $99
-* WiFi comm
+* 4000 thb at lazada
+* WiFi comm, 100 meter max
+* Control with smartphone
+* Intel chip onboard
+* Forward-facing camera
 
 Parrot AR
 
