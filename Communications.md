@@ -3,10 +3,10 @@ https://www.911security.com/learn/airspace-security/drone-fundamentals/drone-com
 
 ## Three groups of data
 
-Control (ground to uav)
-* Fly (ala joysticks): throttle, yaw, pitch, roll
+UAV Control (ground to uav)
+* Fly: throttle, yaw, pitch, roll
 * Settings
-* Modes and manuevers
+* Flight modes and manuevers
 * Camera gimbal
 
 Video (uav to ground)
@@ -26,7 +26,7 @@ WiFi
 * 802.11
 
 BT Bluetooth
-* no range, ignore this
+* no range, useful only to configure the FC from your phone
 
 ## Radio Frequency
 
