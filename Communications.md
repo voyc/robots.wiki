@@ -26,7 +26,7 @@ WiFi
 * 802.11
 
 BT Bluetooth
-* no range, useful only to configure the FC from your phone
+* no range, useful only to configure the FC from your phone via the SpeedyBee Android app
 
 ## Radio Frequency
 
