@@ -19,7 +19,7 @@ Telemetry (uav to ground)
 
 RF radio frequency
 * long range, up to 50 miles
-* 5.8GHz
+* 900MHz to 5.8GHz, controlled by FCC
 
 WiFi
 * short range, up to 600 meters
