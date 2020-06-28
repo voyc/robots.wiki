@@ -22,10 +22,22 @@ RF radio frequency
 * 5.8GHz
 
 WiFi
-* short range, up to 100 meters
+* short range, up to 600 meters
 * 802.11
 
 BT Bluetooth
 * no range, ignore this
+
+## Radio Frequency
+
+Inverse relationship between frequency and wavelength.  
+* High frequency => short wavelength
+* Low frequency => long wavelength
+
+Long wavelength radio waves have ability to get around trees and other obstacles.
+
+Short wavelength signals have longer range.
+
+
 
 
