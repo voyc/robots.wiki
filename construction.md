@@ -47,7 +47,7 @@ You have to buy a receiver for each drone specific to the RC.  Companies sell th
 TBS Tango II, $160, Crossfire built-in, battery built in, USB-C charging, recommended by Mr Steele.
 
 ## Simulator
-Velocidrone
+Velocidrone, $20, windows
 
 Game simulators, with moon gravity.
 * DRL drone racing league
