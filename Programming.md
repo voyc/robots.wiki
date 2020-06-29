@@ -35,7 +35,7 @@ https://www.jetsonhacks.com/2016/04/11/gtc-2016-flying-robot-demo/
 FrSky makes
 Taranis RC which runs 
 OpenTX firmware which embeds
-LUA scripting language
+Lua scripting language
 
 OpenCV, computer vision, 2500 algorithms, mostly non-neural-net
 
