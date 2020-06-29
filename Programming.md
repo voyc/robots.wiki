@@ -81,4 +81,25 @@ https://m.youtube.com/watch?v=vDOkUHNdmKs
 * MAVSDK, open source MAVLink library with APIs for C++, Swift, and Python.
 * QGroundControl, open source GCS for Android, iOS, Windows, Mac, Linux.
 
+## software stack
+Ground station
+Autopilot ground
+Communications
+Autopilot onboard
+FC firmware
 
+## distributed processing
+Onboard
+FC
+Microcontroller
+
+Offboard
+GCS
+RC
+Vrx
+
+Autopilot
+Inputs: video, telemetry, human requests
+Output: flight control commands
+
+Aerial surveillance drone
