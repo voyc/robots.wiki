@@ -13,6 +13,21 @@ RC cars receive PWM codes.
 
 https://www.instructables.com/id/Computer-Controlled-Quadrotor-the-Easiest-Way/
 
+## Platforms
+Ground off-board
+* Linux
+* Windows
+* Mac
+* Android
+* iOS
+
+UAV onboard
+* FC
+* Arduino
+* Raspberry Pi
+* Jetson Nano
+
+
 dronekit
 
 https://www.jetsonhacks.com/2016/04/11/gtc-2016-flying-robot-demo/
