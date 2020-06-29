@@ -34,12 +34,33 @@ TX Companion software runs on a PC. You can plug your radio transmitter into you
 
 Setup model.  Can fly multiple aircraft with one controller.  Setup a model for each drone.
 
+Taranis, made by FrSky, used by, but Not recommended by, Mr. Steele.
+
+The transmitter is often a separate add-on board within the RC. 
+
+2.4 GHz, most common frequency. 900 MHz is used by Mr. Steele as it has longer range and less susceptible to obstacles.
+
+Crossfire made by TBS, the current state-of-the-art transmitter, because of its long range. 900MHz.
+
+You have to buy a receiver for each drone specific to the RC.  Companies sell the RC cheap and make profit on the receivers.
+
+TBS Tango II, $160, Crossfire built-in, battery built in, USB-C charging, recommended by Mr Steele.
+
+## Simulator
+Velocidrone
+
+Game simulators, with moon gravity.
+* DRL drone racing league
+* DCL drone championship league, European version of DRL
+* Liftoff, on steam
+
 ## Flight Controller Firmware
 Firmware to flash on to the flight controller, using a PC.
 * Betaflight - for racing
 * inav - for autonomous flight
 
 inav configurator software runs on PC, Mac, or Linux.  Allows you to flash the flight controller and then change the settings.
+
 
 ## UART
 A serial port, similar to USB port on a laptop
