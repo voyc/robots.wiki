@@ -9,5 +9,5 @@ Purchase mini traffic cones from lazada.  Red.
 1. Image processing.  Scale down.
 /skateboard/train
 
-1. Image labeling.  Use GitHub labelImg to manually draw a bounding rectangle around each cone in the photos.
+1. Image labeling.  Use GitHub tzutalin labelImg to manually draw a bounding rectangle around each cone in the photos.
 
