@@ -14,3 +14,4 @@ Welcome to the robots wiki!
 
 [[Communications]]
 
+[[Journal]]
