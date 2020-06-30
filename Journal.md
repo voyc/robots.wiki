@@ -1,9 +1,9 @@
 
-1. Purchase mini traffic cones from lazada.  Red.
+Purchase mini traffic cones from lazada.  Red.
 
-1. Take photos of a red traffic cones from different angles. Using Android phone.
+29 Jun. Take photos of a red traffic cones from different angles. Using Android phone.
 
-1. Upload photos to Google Drive folder
+30 Jun. Upload photos to Google Drive folder
 /skateboard/cones Raw
 
 1. Image processing.  Scale down.
