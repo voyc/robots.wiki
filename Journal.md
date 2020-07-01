@@ -1,4 +1,5 @@
 
+13 Jun<br/>
 Purchase mini traffic cones from lazada.  Red.
 
 29 Jun<br/>
@@ -11,6 +12,7 @@ Upload photos to Google Drive folder<br/>
 1 Jul<br/>
 create skateboard.ipynb for use with Google Colab
 
+todo<br/>
 Image processing.  Scale down.<br/>
 /My\ Drive/sync/Skateboard/images/cones/raw
 
