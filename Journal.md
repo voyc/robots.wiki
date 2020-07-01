@@ -10,7 +10,8 @@ Upload photos to Google Drive folder<br/>
 /My\ Drive/sync/Skateboard/images/cones/raw
 
 1 Jul<br/>
-create skateboard.ipynb for use with Google Colab
+create skateboard.ipynb for use with Google Colab<br/>
+example https://medium.com/analytics-vidhya/train-yolo-v3-to-detect-custom-objects-with-free-gpu-d8d0262100fe
 
 todo<br/>
 Image processing.  Scale down.<br/>
