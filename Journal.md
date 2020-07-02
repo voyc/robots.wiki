@@ -15,7 +15,7 @@ example https://medium.com/analytics-vidhya/train-yolo-v3-to-detect-custom-objec
 
 2 Jul<br/>
 Image processing.  Scale down.<br/>
-$ python3 prepimage.py
+$ python3 prepimage.py<br/>
 output into folder:<br/>
 /My\ Drive/sync/skateboard/images/cones/train
 
