@@ -19,3 +19,16 @@ Image processing.  Scale down.<br/>
 
 Image labeling.  Use GitHub tzutalin labelImg to manually draw a bounding rectangle around each cone in the photos.
 
+x, y, w, l
+124, 267, 265, 408
+
+124, 267, 141, 141
+
+124/405, 267/720, 141/405, 141/720
+0 0.3061728395, 0.37083333333, 0.34814814814, 0.19583333333
+
+0 0.501608 0.481009 0.334405 0.191720
+
+y high to low, low to high ?
+normalized ?
+
