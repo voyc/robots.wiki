@@ -15,13 +15,19 @@ example https://medium.com/analytics-vidhya/train-yolo-v3-to-detect-custom-objec
 
 2 Jul<br/>
 Image processing.  Scale down.<br/>
+$ python3 prepimage.py
+output into folder:<br/>
 /My\ Drive/sync/skateboard/images/cones/train
 
 Image labeling.  There are several labeling programs.  I used a free online service, 
-https://www.makesense.ai/
+https://www.makesense.ai/<br/>
 5 fields:
-index into label list in file classes.name, we use only one label: cone, index 0
-x normalized as percentage of width
-y (top to bottom) normalized as percentage of height
-w normalized as percentage of width
-h normalized as percentage of height
+* index into label list in file classes.name, we use only one label: cone, index 0
+* x normalized as percentage of width
+* y (top to bottom) normalized as percentage of height
+* w normalized as percentage of width
+* h normalized as percentage of height
+one .txt file for each .jpg file<br/>
+also one file named classes.name<br/>
+output into folder:<br/>
+/My\ Drive/sync/skateboard/images/cones/train
