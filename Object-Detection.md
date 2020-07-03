@@ -30,5 +30,11 @@ Python libraries with built-in object detection algorithms
 * OpenCV
 * TensorFlow
 
+What is a model?
+* the output of a training session?
+* Data structure of a "model" or "network"?
+
+Inference Graph?
+
 
 
