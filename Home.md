@@ -15,3 +15,5 @@ Welcome to the robots wiki!
 [[Communications]]
 
 [[Journal]]
+
+[[Object Detection]]
