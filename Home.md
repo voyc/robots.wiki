@@ -17,3 +17,5 @@ Welcome to the robots wiki!
 [[Journal]]
 
 [[Object Detection]]
+
+[[Processors]]
