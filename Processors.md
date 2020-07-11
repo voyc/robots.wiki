@@ -6,7 +6,7 @@ Nvidia Jetson
 Arduino
 * Uno
 * Mega
-* sensor add-on board
+* sensor shield: add-on board
 
 Raspberry Pi
 * 3
