@@ -1,7 +1,7 @@
 [[Tello Python]]
 
 
-Tello vs Tello EDU
+### Tello vs Tello EDU
 According to two youtubers, there are two features added to the EDU model:
 1. Tello EDU supports Swift, Python, Scratch, while Tello supports only Swift
 1. Tello EDU supports swarms, Tello does not
