@@ -2,6 +2,7 @@
 Nvidia Jetson
 * Nano
 * TX
+* Xavier NX
 
 Arduino
 * Uno
