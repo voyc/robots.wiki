@@ -33,3 +33,15 @@ one row for each detected object<br/>
 * w normalized as percentage of width
 * h normalized as percentage of height
 
+13 Jul
+Received Tello drone.
+Had to do three things to get it to hover.
+1. Calibrate.
+1. Turn off the AC.
+1. Lay a patterned sheet down on the floor.
+
+Tried two apps.
+1. Tello.  official app from DJI/Ryze.
+1. TelloMe.  from volate!lo.  Like Tello plus FollowMe capability.  volate!lo also makes TelloFPV, which I will not try.
+
+
