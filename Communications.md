@@ -22,11 +22,14 @@ RF radio frequency
 * 900MHz to 5.8GHz, controlled by FCC
 
 WiFi
-* short range, up to 600 meters
+* 100m range, can be extended with Xiaomi Mi Wifi Extender
 * 802.11
+2.4 GHz
 
 BT Bluetooth
-* no range, useful only to configure the FC from your phone via the SpeedyBee Android app
+* 60m
+* useful to configure the FC from your phone via the SpeedyBee Android app
+* 2.4 GHz
 
 ## Radio Frequency
 
