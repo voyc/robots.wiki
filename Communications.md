@@ -27,7 +27,7 @@ WiFi
 2.4 GHz
 
 BT Bluetooth
-* 60m
+* 60m range
 * useful to configure the FC from your phone via the SpeedyBee Android app
 * 2.4 GHz
 
