@@ -7,11 +7,6 @@ Tello3.py <br/>
 makes socket connection to the tello<br/>
 then runs a loop to send commands to the tello <br/>
 
-Sample code
-* github:dji-sdk/Tello-Python, python 2.7
-* github:microlinux/tello, class Tello, wrapper
-* 
-
 IP
 * Tello: 192.168.10.1
 * ground: 0.0.0.0
@@ -94,3 +89,9 @@ where:
 * agx: Acceleration x,
 * agy: Acceleration y,
 * agz: Acceleration z,
+
+## Third-party Sample code
+* github:dji-sdk/Tello-Python, python 2.7
+* github:microlinux/tello, class Tello, wrapper
+* 
+
