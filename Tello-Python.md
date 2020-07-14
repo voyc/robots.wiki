@@ -13,7 +13,7 @@ Sample code
 * 
 
 IP
-* Tello: 192.168.l10.1
+* Tello: 192.168.10.1
 * ground: 0.0.0.0
 
 UDP ports
