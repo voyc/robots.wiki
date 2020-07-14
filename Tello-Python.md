@@ -1,6 +1,6 @@
 Programming the Tello using Python
 
-The Tello is ideal for someone who wants to write a ground-based autopilot, and not screw around with hardware and configuration details.
+The Tello is ideal for someone who wants to write a ground-based autopilot, and not screw around with hardware and firmware and configuration details.
 
 [Tello SDK Documentation](https://terra-1-g.djicdn.com/2d4dce68897a46b19fc717f3576b7c6a/Tello%20%E7%BC%96%E7%A8%8B%E7%9B%B8%E5%85%B3/For%20Tello/Tello%20SDK%20Documentation%20EN_1.3_1122.pdf)
 from ryzerobotics.com
