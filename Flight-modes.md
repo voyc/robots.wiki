@@ -35,6 +35,7 @@ Follow me
   * Spiral 360° away from or towards subject
   * Cable, fly a straight line overhead keeping camera aimed at subject
   * Rocket, shoot straight up away from subject
+  * Spotlight, fly pitch and roll with one joystick while computer handles throttle and yaw to keep subject centered 
 
 Waypoint, mission
 * Pre-programed flight-path of GPS coordinates
