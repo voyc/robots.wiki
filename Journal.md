@@ -44,4 +44,7 @@ Tried two apps.
 1. Tello.  official app from DJI/Ryze.
 1. TelloMe.  from volate!lo.  Like Tello plus FollowMe capability.  volate!lo also makes TelloFPV, which I will not try.
 
-
+16 jul
+Flew Tello outside
+TelloMe does not do orbit and follow at the same time.
+Video drops frames with increased distanced.
