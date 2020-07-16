@@ -19,6 +19,8 @@ https://stackoverflow.com/questions/336866/how-to-implement-a-minimal-server-for
 How to get IP?  Polling?
 hostname -i
 
+start both webserver.py and ajaxserver.py
+
 
 
 ## State of the Art
