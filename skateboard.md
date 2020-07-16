@@ -1,5 +1,26 @@
 # Autonomous Skateboard
 
+## todo
+Battery specs for nano
+
+
+Boot nano in embedded mode
+
+
+Run python program on boot
+
+Python webserver
+https://docs.python.org/3/library/http.server.html
+https://github.com/howCodeORG/Simple-Python-Web-Server/blob/master/serv.py
+
+Python Ajax server
+https://stackoverflow.com/questions/336866/how-to-implement-a-minimal-server-for-ajax-in-python
+
+How to get IP?  Polling?
+hostname -i
+
+
+
 ## State of the Art
 As of June 2020, a youtube search reveals only one project involving a robot or autonomous skateboard.
 * https://www.youtube.com/watch?v=LEmKBrcBGcM
