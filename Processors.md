@@ -1,7 +1,8 @@
 
 Nvidia Jetson
 * Nano
-* TX
+* TX1, TX2
+* AGX Xavier
 * Xavier NX
 
 Arduino
