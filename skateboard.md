@@ -24,7 +24,7 @@ start webserver.py and ajaxserver.py simultaneously
 
 
 ## State of the Art
-As of June 2020, a youtube search reveals only one project involving a robot or autonomous skateboard.
+As of June 2020, a youtube search reveals only one project involving a robotic or autonomous skateboard.
 * https://www.youtube.com/watch?v=LEmKBrcBGcM
 This involves weight distribution to "pump" a skateboard in a small half-pipe. No steering.
 
