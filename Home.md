@@ -1,10 +1,16 @@
 Welcome to the robots wiki!
 
+Our robot projects:
+
 [[tram]]
 
 [[skateboard]]
 
 [[billiards]]
+
+[[Journal]]
+
+Notes on robotics in general:
 
 [[components]]
 
@@ -13,8 +19,6 @@ Welcome to the robots wiki!
 * [[batteries]]
 
 [[Communications]]
-
-[[Journal]]
 
 [[Object Detection]]
 
