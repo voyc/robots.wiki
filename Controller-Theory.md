@@ -1,8 +1,9 @@
 Bang-bang controller.  One-off. Two-step.  Like a household thermostat.
 
-Continuous value.
+Continuous feedback.
 
 Classical control.
 
 Modern control.
 
+Governor
