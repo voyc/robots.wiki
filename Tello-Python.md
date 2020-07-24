@@ -93,7 +93,10 @@ where:
 * agz: Acceleration z,
 
 ## Third-party Sample code
-* github:dji-sdk/Tello-Python, python 2.7
+* [github:dji-sdk/Tello-Python](https://github.com/dji-sdk/Tello-Python), python 2.7
+  * Single_Tello_Test 
+  * Tello_Video
+  * Tello_Video_With_Pose_Recognition
 * github:microlinux/tello, class Tello, wrapper
 * 
 
