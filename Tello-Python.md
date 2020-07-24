@@ -100,3 +100,8 @@ where:
 * [github:microlinux/tello](https://github.com/microlinux/tello), class Tello, wrapper
 * [Murtazahassan: Programming Drone to Follow Object](https://www.murtazahassan.com/programming-drone-to-follow-object/)
 
+* https://www.youtube.com/watch?v=gLJowTOkZVo&t=425s
+
+* openCV python videocapture
+
+* https://tellopilots.com/threads/video-port-sdk-and-non-sdk.2290/
