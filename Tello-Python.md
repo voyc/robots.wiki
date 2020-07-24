@@ -98,5 +98,5 @@ where:
   * Tello_Video
   * Tello_Video_With_Pose_Recognition
 * github:microlinux/tello, class Tello, wrapper
-* 
+* [Murtazahassan: Programming Drone to Follow Object](https://www.murtazahassan.com/programming-drone-to-follow-object/)
 
