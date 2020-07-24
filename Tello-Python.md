@@ -97,11 +97,11 @@ where:
   * Single_Tello_Test 
   * Tello_Video
   * Tello_Video_With_Pose_Recognition
-* [github:microlinux/tello](https://github.com/microlinux/tello), class Tello, wrapper
+
+* [github:microlinux/tello](https://github.com/microlinux/tello), class Tello, wrapper written by a guy reading the SDK, without even owning a drone.  Sends commands only, no video.
+
 * [Murtazahassan: Programming Drone to Follow Object](https://www.murtazahassan.com/programming-drone-to-follow-object/)
 
-* https://www.youtube.com/watch?v=gLJowTOkZVo&t=425s
+* search: openCV python videocapture
 
-* openCV python videocapture
-
-* https://tellopilots.com/threads/video-port-sdk-and-non-sdk.2290/
+* [Gobot Hacking of Tello](https://gobot.io/blog/2018/04/20/hello-tello-hacking-drones-with-go/), hacking the tello evidently revealing an alternative lower-level API, April 2018
