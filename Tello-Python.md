@@ -98,6 +98,8 @@ where:
   * Tello_Video
   * Tello_Video_With_Pose_Recognition
 
+* [github:Virodroid/easyTello](https://github.com/Virodroid/easyTello), python 3, port of Tello_Video from dji-sdk above
+
 * [github:microlinux/tello](https://github.com/microlinux/tello), class Tello, wrapper written by a guy reading the SDK, without even owning a drone.  Sends commands only, no video.
 
 * [Murtazahassan: Programming Drone to Follow Object](https://www.murtazahassan.com/programming-drone-to-follow-object/)
