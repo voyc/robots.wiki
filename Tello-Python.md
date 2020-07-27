@@ -108,32 +108,5 @@ where:
 
 * [Gobot Hacking of Tello](https://gobot.io/blog/2018/04/20/hello-tello-hacking-drones-with-go/), hacking the tello evidently revealing an alternative lower-level API, April 2018
 
-# Socket Programming
-## TCP vs UDP
-Transmission Control Protocol (TCP)
-* Used by http
-* Two-way communication with return code
-
-User Datagram Protocol (UDP)
-* one-way broadcast, no return code
-
-## Python2 vs Python3
-
-## Client vs Server
-import socket,sys
-
-### Client
-instantiate socket object
-``sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-
-connect, send, close
-`sock.connect ((sys.argv[1], 10000))`
-sock.send (buffer.encode())
-sock.close
-
-## Threading
-
-## text vs video
-capture
-
-
+## References
+[[Python Socket Programming]]
