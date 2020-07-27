@@ -11,7 +11,8 @@ User Datagram Protocol (UDP)
 In Python2, string is a sequence of bytes.<br/>
 In Python3, string and bytes are different.<br/>
 Use encode() and decode() to convert between the two.<br/>
-
+`bytes = str.encode('utf-8')`<br/>
+`str = bytes.decode('utf-8')`<br/>
 
 ## Client vs Server
 import socket,sys
