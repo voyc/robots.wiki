@@ -107,3 +107,18 @@ where:
 * search: openCV python videocapture
 
 * [Gobot Hacking of Tello](https://gobot.io/blog/2018/04/20/hello-tello-hacking-drones-with-go/), hacking the tello evidently revealing an alternative lower-level API, April 2018
+
+# Socket Programming
+## TCP vs UDP
+
+## Python2 vs Python3
+
+## Client vs Server
+bind, connect
+
+## Threading
+
+## text vs video
+capture
+
+
