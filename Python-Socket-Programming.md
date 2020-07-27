@@ -8,11 +8,12 @@ User Datagram Protocol (UDP)
 * one-way broadcast, no return code
 
 ## Python2 vs Python3
-In Python2, string is a sequence of bytes.<br/>
-In Python3, string and bytes are different.<br/>
-Use encode() and decode() to convert between the two.<br/>
-`bytes = str.encode('utf-8')`<br/>
-`str = bytes.decode('utf-8')`<br/>
+In Python2, string is a sequence of bytes.
+
+In Python3, string and bytes are different.
+Use encode() and decode() to convert between the two:
+* `bytes = str.encode('utf-8')`
+* `str = bytes.decode('utf-8')`
 
 ## Client vs Server
 import socket,sys
