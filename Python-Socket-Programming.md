@@ -47,6 +47,21 @@ connect, send, close<br/>
 
 ## Threading
 
+if cv2.waitKey(1) & 0xFF == ord('q')
+
+waitKey(1) # wait for one millisecond
+waitKey(0) # wait forever
+
+In this loop, the delay of only one msec allows the human eye to see a continuous video.
+cap = cv2.VideoCapture(0)
+while True:
+      ret, frame = cap.read() #returns ret and the frame
+      cv2.imshow('frame',frame)
+
+      if cv2.waitKey(1) & 0xFF == ord('q'):
+          break
+
+
 ## text vs video
 capture
 
