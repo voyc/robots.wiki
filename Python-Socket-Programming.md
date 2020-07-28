@@ -65,4 +65,10 @@ while True:
 ## text vs video
 capture
 
+## Resources
+Python3 Sockets Tutorial
+https://pythonprogramming.net/sockets-tutorial-python-3/
+
+documentation
+https://docs.python.org/3/library/socket.html
 
