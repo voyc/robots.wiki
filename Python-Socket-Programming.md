@@ -72,3 +72,24 @@ https://pythonprogramming.net/sockets-tutorial-python-3/
 documentation
 https://docs.python.org/3/library/socket.html
 
+Why put the receive command in a while loop? To support any length of input.
+
+Why put the receive command loop in a thread, separate from the send command? In a UDP system we are not guaranteed that either the send or the receive will complete correctly.  Therefore we must not do blocking on either the send or the receive.
+
+UDP sample
+https://pymotw.com/2/socket/udp.html
+
+UDP video
+https://answers.opencv.org/question/69123/sending-opencv-frames-through-udp-socket-python/
+
+UDP video
+https://stackoverflow.com/questions/46912475/python-webcam-stream-over-udp-socket
+
+
+'''triple quote multiline strings and enclose both single and double quoted'''
+
+print(f'string with {expression} enclosed in curly braces')
+https://docs.python.org/3/tutorial/inputoutput.html
+
+openCV grabCut creates a mask for separating a foreground figure from it's background.
+
