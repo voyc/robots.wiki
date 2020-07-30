@@ -85,11 +85,14 @@ https://answers.opencv.org/question/69123/sending-opencv-frames-through-udp-sock
 UDP video
 https://stackoverflow.com/questions/46912475/python-webcam-stream-over-udp-socket
 
-
+## Miscellaneous Python
+### Triple quotes
 '''triple quote multiline strings and enclose both single and double quoted'''
 
+### String Formating
 print(f'string with {expression} enclosed in curly braces')
 https://docs.python.org/3/tutorial/inputoutput.html
 
+###  grabcut
 openCV grabCut creates a mask for separating a foreground figure from it's background.
 
