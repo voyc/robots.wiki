@@ -8,7 +8,7 @@
 Sockets is the only mechanism for cross-platform IPC.
 
 ## Python implementation
-`import sockets,sys`
+`import socket`
 
 ## TCP vs UDP
 Transmission Control Protocol (TCP)
@@ -45,22 +45,20 @@ connect, send, close<br/>
 `sock.send (buffer.encode())`<br/>
 `sock.close`<br/>
 
-## Threading
+## openCV Video from camera
+`import opencv as cv`
+`cap = cv.VideoCapture(n) # capture from attached camera number n`<br/>
+`ret, frame = cap.read() # read one frame`<br/>
+`cv.imshow('frame',frame) # show the frame`<br/>
+`cv.waitKey(n) # wait for n ms`<br/>
 
-if cv2.waitKey(1) & 0xFF == ord('q')
+`cap = cv2.VideoCapture(0) # capture from camera`<br/>
+`while True:`<br/>
+`      ret, frame = cap.read() #returns ret and the frame`<br/>
+`      cv2.imshow('frame',frame)`<br/>
 
-waitKey(1) # wait for one millisecond
-waitKey(0) # wait forever
-
-In this loop, the delay of only one msec allows the human eye to see a continuous video.
-cap = cv2.VideoCapture(0)
-while True:
-      ret, frame = cap.read() #returns ret and the frame
-      cv2.imshow('frame',frame)
-
-      if cv2.waitKey(1) & 0xFF == ord('q'):
-          break
-
+`      if cv2.waitKey(1) & 0xFF == ord('q'): # delay 1ms allows human eye to see continuous video`<br/>
+          break`<br/>
 
 ## text vs video
 capture
