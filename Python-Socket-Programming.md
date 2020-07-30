@@ -46,19 +46,13 @@ connect, send, close<br/>
 `sock.close`<br/>
 
 ## openCV Video from camera
-`import opencv as cv`
-`cap = cv.VideoCapture(n) # capture from attached camera number n`<br/>
-`ret, frame = cap.read() # read one frame`<br/>
-`cv.imshow('frame',frame) # show the frame`<br/>
-`cv.waitKey(n) # wait for n ms`<br/>
-
-`cap = cv2.VideoCapture(0) # capture from camera`<br/>
+`import opencv as cv`<br/>
+`cap = cv.VideoCapture(0) # capture from attached camera number 0`<br/>
 `while True:`<br/>
-`      ret, frame = cap.read() #returns ret and the frame`<br/>
-`      cv2.imshow('frame',frame)`<br/>
-
-`      if cv2.waitKey(1) & 0xFF == ord('q'): # delay 1ms allows human eye to see continuous video`<br/>
-          break`<br/>
+`      ret, frame = cap.read() # read one frame`<br/>
+`      cv.imshow('frame',frame) # display one frame`<br/>
+`      if cv.waitKey(1) & 0xFF == ord('q'): # delay 1ms allows human eye to see continuous video`<br/>
+`          break                             # note: waitKey(0) blocks`<br/>
 
 ## text vs video
 capture
