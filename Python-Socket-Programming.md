@@ -78,7 +78,8 @@ UDP video
 https://stackoverflow.com/questions/46912475/python-webcam-stream-over-udp-socket
 
 TCP Chat App Tutorial
-https://pythonprogramming.net/client-chatroom-sockets-tutorial-python-3/?completed=/server-chatroom-sockets-tutorial-python-3/
+* [Server](https://pythonprogramming.net/server-chatroom-sockets-tutorial-python-3/)
+* [Client](https://pythonprogramming.net/client-chatroom-sockets-tutorial-python-3/?completed=/server-chatroom-sockets-tutorial-python-3/)
 
 ## Miscellaneous Python
 ### Triple quotes
