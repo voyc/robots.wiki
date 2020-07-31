@@ -67,6 +67,12 @@ ERROR: No matching distribution found for opencv-python
 
 Why would I use pip vs apt-get?
 
+I ran 
+`sudo apt-get remove python-opencv`
+`sudo apt-get purge python-opencv`
+still no module named 'cv2'
+
+
 
 
 
