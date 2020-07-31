@@ -61,5 +61,12 @@ I ran
 and now `import cv2` says
 ModuleNotFoundError: No module named 'cv2'
 
+`pip install opencv-python` says
+ERROR: Could not find a version that satisfies the requirement opencv-python (from versions: none)
+ERROR: No matching distribution found for opencv-python
+
+Why would I use pip vs apt-get?
+
+
 
 
