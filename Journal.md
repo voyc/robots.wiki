@@ -48,3 +48,18 @@ Tried two apps.
 Flew Tello outside
 TelloMe does not do orbit and follow at the same time.
 Video drops frames with increased distanced.
+
+31 Jul
+I've been running programs driving the Tello, testing sockets, and using OpenCV.
+Today, I got an error Failed to load module "canberra-gtk-module"
+Traceback (most recent call last):
+  File "color.py", line 118, in <module>
+    img = cv2.imread(coneimg, CV_LOAD_IMAGE_COLOR);
+NameError: name 'CV_LOAD_IMAGE_COLOR' is not defined
+I ran 
+`sudo apt-get install python-opencv`
+and now `import cv2` says
+ModuleNotFoundError: No module named 'cv2'
+
+
+
