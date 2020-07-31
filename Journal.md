@@ -72,6 +72,10 @@ I ran
 `sudo apt-get purge python-opencv`
 still no module named 'cv2'
 
+Corrected using `sudo apt-get install python3-opencv`
+It installed version 3.2.  Don't know how to get 3.3.1.
+
+
 
 
 
