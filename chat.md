@@ -21,7 +21,7 @@
 * demos at websocket.org, like wss://echo.websocket.org
 
 # Python websockets
-$ pip install websockets
+$ pip install websockets<br/>
 $ import websockets
 
 websockets is a python package maintained by PyPI.
