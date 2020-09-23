@@ -3,7 +3,7 @@ chat - A chat client and server can be hardcoded using sockets.  The clients can
 
 webchat - must run over the internet with the client chat window in a browser page, and it must use TCP and HTTP.  Prior to 2010 webchat would require client polling, constantly checking for new messages.
 
-websocket - Since 2010, with HTML5, websockets enable full-duplex (two-way) communications, after a connection between client and server.
+websocket - Since 2010, with HTML5, the websocket protocol enables full-duplex (two-way) communications, after a connection between client and server.
 
 
 commercial servers
