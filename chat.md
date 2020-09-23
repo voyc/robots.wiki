@@ -18,6 +18,7 @@ websocket - Since 2010, with HTML5, the websocket protocol enables full-duplex (
   * wss//: using port 443, secure
 * browser developer tools inspect handshake and frames
 * not restricted by same-origin policy
+* demos at websocket.org, like wss://echo.websocket.org
 
 # Python websockets
 $ pip install websockets
