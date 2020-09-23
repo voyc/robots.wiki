@@ -7,6 +7,10 @@
 
 **websocket** - Since 2010, with HTML5, the websocket protocol enables full-duplex (two-way) communications over the internet, after a connection between client and server.
 
+**WAMP** - Web Application Messaging Protocol.  Additional protocols built on top of websockets.
+* Publish and Subscribe (PubSub)
+* rRPC - routed Remote Procedure Calls
+
 # websockets
 * part of HTML5
 * implemented in browsers since 2010,2011
