@@ -1,10 +1,21 @@
-
+# definitions
 chat - A chat client and server can be hardcoded using sockets.  The clients can be implemented with a GUI or using the terminal command line.
 
 webchat - must run over the internet with the client chat window in a browser page, and it must use TCP and HTTP.  Prior to 2010 webchat would require client polling, constantly checking for new messages.
 
 websocket - Since 2010, with HTML5, the websocket protocol enables full-duplex (two-way) communications, after a connection between client and server.
 
+# websockets
+* part of HTML5
+* implemented in browsers since 2010,2011
+* supported by nginx since 2013
+* predecessor: Comet
+* full-duplex communication
+* two new URI schemes
+  * ws//: using port 80
+  * wss//: using port 443, secure
+* browser developer tools inspect handshake and frames
+* not restricted by same-origin policy
 
 commercial servers
 
@@ -35,15 +46,4 @@ Communications without a hub or router.
 * Mobile ad hoc network (MANET)
 * Flying ad hoc network (FANET)
 
-# websockets
-* part of HTML5
-* implemented in browsers since 2010,2011
-* supported by nginx since 2013
-* predecessor: Comet
-* full-duplex communication
-* two new URI schemes
-  * ws//: using port 80
-  * wss//: using port 443, secure
-* browser developer tools inspect handshake and frames
-* not restricted by same-origin policy
 
