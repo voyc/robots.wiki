@@ -19,7 +19,17 @@ websocket - Since 2010, with HTML5, the websocket protocol enables full-duplex (
 * browser developer tools inspect handshake and frames
 * not restricted by same-origin policy
 
-commercial servers
+# Python websockets
+$ pip install websockets
+$ import websockets
+
+websockets is a python package maintained by PyPI.
+
+# websocket hosting at A2
+# Examples and demos
+
+
+# commercial servers
 
 Pusher
 Pusher - a service providing webchat capabilities for your website
