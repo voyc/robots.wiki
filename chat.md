@@ -32,3 +32,16 @@ Communications without a hub or router.
 * Wireless ad hoc network (WANET)
 * Mobile ad hoc network (MANET)
 * Flying ad hoc network (FANET)
+
+# websockets
+* part of HTML5
+* implemented in browsers since 2010,2011
+* supported by nginx since 2013
+* predecessor: Comet
+* full-duplex communication
+* two new URI schemes
+  * ws//: using port 80
+  * wss//: using port 443, secure
+* browser developer tools inspect handshake and frames
+* not restricted by same-origin policy
+
