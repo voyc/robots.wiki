@@ -2,6 +2,10 @@ chat
 
 SocketChat vs WebChat
 
+Client polling vs websocket
+
+commercial servers
+
 Pusher
 Pusher - a service providing webchat capabilities for your website
 
