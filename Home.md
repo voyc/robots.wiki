@@ -27,3 +27,5 @@ Notes on robotics in general:
 [[Tello]]
 
 [[Controller Theory]]
+
+[[chat]]
