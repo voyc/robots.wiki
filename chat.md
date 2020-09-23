@@ -19,7 +19,7 @@ flask_socketio, allow flask to use full-duplex low-latency comm protocols like w
 
 tornado
 
-SocketChat
+* SocketChat
 WebChat
 wifi = wlan
 wifi p2p = wifi direct
