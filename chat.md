@@ -18,3 +18,13 @@ flask_socketio, allow flask to use full-duplex low-latency comm protocols like w
 
 
 tornado
+
+SocketChat
+WebChat
+wifi = wlan
+wifi p2p = wifi direct
+Wireless ad hoc network (WANET)
+Mobile ad hoc network (MANET)
+Flying ad hoc network (FANET)
+
+
