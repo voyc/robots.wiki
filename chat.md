@@ -25,20 +25,22 @@
 * demos at websocket.org, like wss://echo.websocket.org
 
 # Python websockets
+websockets is a python package maintained by PyPI.<br/>
 $ pip install websockets<br/>
 $ import websockets
 
-websockets is a python package maintained by PyPI.
+websockets requires asyncio
 
-asyncio - package included in standard libraries
+# asyncio
+asyncio - a package included in standard libraries
 
+Two new Python language keywords for use with asyncio. 
 async - python keyword<br/> 
 await - python keyword
 
-
-
-
 # websocket hosting at A2
+
+
 # Examples and demos
 
 
