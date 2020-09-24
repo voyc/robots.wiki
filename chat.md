@@ -30,6 +30,14 @@ $ import websockets
 
 websockets is a python package maintained by PyPI.
 
+asyncio - package included in standard libraries
+
+async - python keyword<br/> 
+await - python keyword
+
+
+
+
 # websocket hosting at A2
 # Examples and demos
 
