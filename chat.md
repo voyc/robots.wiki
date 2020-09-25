@@ -29,16 +29,7 @@ websockets is a python package maintained by PyPI.<br/>
 $ pip install websockets<br/>
 $ import websockets
 
-websockets requires asyncio
-
-# asyncio
-asyncio - a package included in standard libraries
-
-Two new Python language keywords for use with asyncio. 
-async - python keyword<br/> 
-await - python keyword
-
-For more about asyncio see [How to use Python :: Concurrency](https://docs.google.com/document/d/1fUgOTC2qdIaM0bQVj_8dOaBwXdH1e5J8SS_6YiR8m8k/edit#heading=h.odhs1jcs8nys)
+websockets requires asyncio - see [How to use Python :: Concurrency](https://docs.google.com/document/d/1fUgOTC2qdIaM0bQVj_8dOaBwXdH1e5J8SS_6YiR8m8k/edit#heading=h.odhs1jcs8nys)
 
 # websocket hosting at A2
 
