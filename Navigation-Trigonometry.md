@@ -51,23 +51,18 @@ the inverse functions return the angle, given the ratio of the two sides
         a = arccos(adj/hyp)
         a = arctan(opp/adj)
 
------PYTHAGOREAN THEOREM-----
+## Pythagorean Theorem
 
         sq(dx) + sq(dy) = sq(hyp)  
 
------LAW OF SINES-----
+## Law of Sines
 
         see: https://www.mathsisfun.com/algebra/trig-sine-law.html 
 
         The ratios of eadh side over the sine of its opposite angle
         are equal.
                 opp(a)/sin(a) = opp(b)/sin(b)  = opp(c)/sin(c)
-
------
-
-
-
-Terms
+## Terms
 
         Heading - direction the vehicle is pointing
         Course - direction the vehicle is moving, may be different from heading due to drift
@@ -77,7 +72,7 @@ Terms
         angle - the angle within the right triangle, always < 90 degrees (in radians)
         theta - the obtuse angle indicating direction within the circle (in radians)
 
-units conventions:
+## Units Conventions:
         radians - 2pi to a circle, oriented at 3 o'clock
         compass degrees - 360 to a circle, oriented to 12 o'clock
 
@@ -104,7 +99,6 @@ theta is an obtuse angle between 0 and 2pi
 theta between 0 and pi indicates the line is going up
 theta between pi and 2pi indicates the line is going down
 
-
 -dy, -dx => +slope, down to the left , quadrant 3 ll
 +dy, +dx => +slope, up   to the right, quadrant 1 ur
 -dy, +dx => -slope, down to the right, quadrant 4 lr
@@ -130,9 +124,6 @@ if dy/dx is negative, arctan(dy/dx) is negative (in quadrants 2 and 4)
 
 Summary
         slope -> angle -> theta -> heading
-
-        
-
 
 sides -> ratio -> angle -> theta -> heading
 dx,dy -> dy/dx -> arctan() -> theta -> heading
