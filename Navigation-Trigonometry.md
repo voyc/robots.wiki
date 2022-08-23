@@ -2,6 +2,8 @@
 
 nav.py
 
+see also: https://docs.google.com/spreadsheets/d/1LO3Nu2v9EHzgbMTeB59HaXaxw9gm1k48L6JluEeYWGw/edit#gid=0
+
 trigonometry for navigation
 
 a route is a series of lines and arcs between points on a map
