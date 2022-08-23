@@ -84,7 +84,7 @@ the inverse functions return the angle, given the ratio of the two sides
 | course           | degrees                              | direction                  | mercator map  |
 | bearing          | degrees                              | direction                  | mercator map  |
 | relative bearing | degrees                              | direction                  | mercator map  |
-~   
+
 
 
         Heading - direction the vehicle is pointing
