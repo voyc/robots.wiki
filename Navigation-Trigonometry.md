@@ -4,13 +4,11 @@ This page provides knowledge to backup the functions in **nav.py**
 
 see also: https://docs.google.com/spreadsheets/d/1LO3Nu2v9EHzgbMTeB59HaXaxw9gm1k48L6JluEeYWGw/edit#gid=0
 
-trigonometry for navigation
-
 a route is a series of lines and arcs between points on a map
 
 a point can be defined relative to a center point in two ways:
         by cartesian coordiates: x,y
-        by polor coordinates: theta, radius
+        by polar coordinates: theta, radius
 
 a line can be represented in two ways:
         by two points
