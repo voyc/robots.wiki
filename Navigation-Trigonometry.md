@@ -65,6 +65,27 @@ the inverse functions return the angle, given the ratio of the two sides
         are equal.
                 opp(a)/sin(a) = opp(b)/sin(b)  = opp(c)/sin(c)
 ## Terms
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+
+object | standard | alternate | indicates | system
+-- | -- | -- | -- | --
+point | (x,y) |   | place | cartesian
+line | (A, B) |   | place, direction, distance | cartesian
+vector | [dx,dy] |   | direction, distance | cartesian
+length | signed float |   | distance | cartesian
+slope | signed float |   | vague direction | cartesian
+angle | radians | degrees | vague direction | polar
+theta | radians | piscale, degrees | direction | polar
+quadrant | integer (1-4) |   | vague direction | polar
+ray | center, theta |   | direction, place | polar
+polar point | center, theta, radius |   | place | polar
+arc | center, theta1, theta2, radius, wise |   | place, direction, distance | polar
+wise | 'cw' or 'ccw' |   | rotational direction | polar
+heading | degrees |   | direction | mercator map
+course | degrees |   | direction | mercator map
+bearing | degrees |   | direction | mercator map
+relative bearing | degrees |   | direction | mercator map
+
 
         Heading - direction the vehicle is pointing
         Course - direction the vehicle is moving, may be different from heading due to drift
