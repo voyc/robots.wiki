@@ -1,6 +1,6 @@
 # Navigation Trigonometry
 
-nav.py
+This page provides knowledge to backup the functions in **nav.py**
 
 see also: https://docs.google.com/spreadsheets/d/1LO3Nu2v9EHzgbMTeB59HaXaxw9gm1k48L6JluEeYWGw/edit#gid=0
 
