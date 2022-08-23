@@ -32,3 +32,4 @@ Notes on robotics in general:
 
 [[sk8]]
 
+[[Navigation Trigonometry]]
