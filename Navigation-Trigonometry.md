@@ -161,4 +161,83 @@ where
     0 0dy / -dx        0   3.14  1.00  180      270   horizontal west
    -1 +dy / -dx    -0.79   2.35  0.75  135      315   ul quadrant 2
 
-                                                                                              73,1-8         9%
+## Cartesian vs Polar Coordinates
+        cartesian coordinate point: x,y
+        polar coordinate point: center, theta, radius
+
+polar coordinates
+
+        as if, looking at a globe at the north pole
+
+        picture a globe
+        rotatated so that you are looking down on the north pole
+        the prime meridian is on the right, and the international dateline is on the left
+        that means the meridians are going counter-clockwise from 0 to 180
+        if you go counterclockwise, the meridians are -1 to -180
+
+        therefore, 
+        theta is always positive
+        angle can be negative or positive
+        theta originates at the positive x-axis
+        angle originates at the x-axis, either negative or positive
+        angle is relative to the quadrant
+        theta is relative to the whole circle
+
+        to calculate 
+        drawing counter-clockwise, the angle will be negative 
+        draw from 40 degrees to -o
+        a point can be positioned 
+        
+        a line between two points can only be drawn one way
+        an arc between two points can be drawn two ways: cw and ccw
+        
+        wise = cw
+        wise = ccw
+        cw = -1
+        ccw = 1
+
+        A, B, center, radius, wise
+        A, B, thetaA, thetaB, center, radius, wise
+
+        can you calculate a center from two points?
+                yes if you know the radius
+        can you calculate the radius?
+                yes if you know the center
+        it would be the point where the lengths are equal
+        and there would be two possible points
+        
+
+if dx is 0, we don't know if the line is going up or down
+options
+        look at the last known heading
+        don't allow identical x values in the cones array
+                also scan left and right values for match
+
+## Angle vs Theta
+        both are given in radians 
+        theta indicates direction, angle does not
+        in fact, angle can indicate one of four thetas, depending on quadrant
+        the signs of dx,dy are required to determine quadrant
+https://socratic.org/questions/how-do-you-convert-3-4-into-polar-coordinates
+
+## Heading vs Theta
+        heading and theta both indicate direction within a circle
+
+        heading is given in compass degrees, 0 to 360, clockwise
+        theta is given in radians, 0 to 2pi, counter-clockwise
+        
+        theta is used in the matplotlib Arc() function
+        heading is used by humans
+
+        conversion functions:
+                theta = thetaFromHeading(heading)
+                heading = headingFromTheta(theta)
+
+line AB has slope, length, heading
+
+thetafrom, theta2
+difference between the two thetas, as a percentage of total theta for the circle 2pi
+
+total length of the circle = circumference = 2pir
+
+pct_thetadiff * circumference
