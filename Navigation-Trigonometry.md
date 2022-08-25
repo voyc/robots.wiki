@@ -22,8 +22,7 @@ an arc can be represented as:
 
 ## Drop a Triangle
 
-Example navigation problem:
-** given a line AB, find the heading and length of the line**
+Example navigation problem: **given a line AB, find the heading and length of the line**
 
 Solution:
 Add point C to make a right triangle ABC, such that
