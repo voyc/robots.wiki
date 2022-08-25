@@ -23,8 +23,9 @@ an arc can be represented as:
 ## Drop a Triangle
 
 Example navigation problem:
-* given a line AB, find the heading and length of the line
+** given a line AB, find the heading and length of the line**
 
+Solution:
 Add point C to make a right triangle ABC, such that
 * point C is the right angle c
 * line AB is the hypotenuse
@@ -33,7 +34,7 @@ Add point C to make a right triangle ABC, such that
 
 from the two points A,B, we know:
         angle c = 90 degrees
-        dx = x~B~ - xA,  horizontal vector
+        dx = xB - xA,  horizontal vector
         dy = yB - yA,  vertical vector
         slope of AB = dy/dx, the ratio of vertical over horizontal
 
