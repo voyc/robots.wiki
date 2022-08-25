@@ -31,29 +31,28 @@ Add point C to make a right triangle ABC, such that
 * angle a at point A is parallel to the x-axis, with length dx from point C
 * angle b at point B is parallel to the y-axis, with length dy from point C
 
-from the two points A,B, we know:
+From the two points A,B, we know:
 * angle c = 90 degrees
 * dx = xB - xA, horizontal vector, length of the adjacent side
 * dy = yB - yA, vertical vector, length of the opposite side
 * slope of AB = dy/dx, the ratio of vertical over horizontal
 
-From here, there are multiple solutions using the equations below.
+Now using the equations below we can calculate the remaining factors:
+* length of AB = square root of (dx squared + dy squared) # pythagorean theorem
+* angle a = arcsin(dy / AB)   # inverse trigonometry functions
+* angle b = arccos(dx / AB) 
 
 ## Trigonometry Functions
 
-the primary functions return the ratio of the sides, per soh cah toa
-        opp/hyp = sin(a)
-        adj/hyp = cos(a)
-        opp/adj = tan(a)
-where
-        adj is dx
-        opp is dy
-        hyp is line AB
+The primary functions return the ratio of the sides, per "soh cah toa".
+* sin(a) = opp/hyp
+* cos(a) = adj/hyp
+* tan(a) = opp/adj
 
-the inverse functions return the angle, given the ratio of the two sides 
-        a = arcsin(opp/hyp)
-        a = arccos(adj/hyp)
-        a = arctan(opp/adj)
+The inverse functions return the angle, given the ratio of the two sides. 
+* a = arcsin(opp/hyp)
+* a = arccos(adj/hyp)
+* a = arctan(opp/adj)
 
 ## Pythagorean Theorem
 
