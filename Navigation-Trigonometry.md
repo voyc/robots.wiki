@@ -22,19 +22,20 @@ an arc can be represented as:
 
 ## Drop a Triangle
 
-example nav problem:
-        given a line AB, find the heading and length of the line
+Example navigation problem:
+* given a line AB, find the heading and length of the line
 
-make a right triangle such that line AB is the hypotenuse, with three angles a,b,c, where:
-        c is the right angle, opposite the hyp
-        a at point A is parallel to the x-axis, with length dx from angle c
-        b at point B is parallel to the y-axis, with length dy from angle c
+Add point C to make a right triangle ABC, such that
+* point C is the right angle c
+* line AB is the hypotenuse
+* angle a at point A is parallel to the x-axis, with length dx from point C
+* angle b at point B is parallel to the y-axis, with length dy from point C
 
 from the two points A,B, we know:
         angle c = 90 degrees
-        dx = xB - xA,  horizontal vector
+        dx = x~B~ - xA,  horizontal vector
         dy = yB - yA,  vertical vector
-        slope of AB = dy/dx, ratio of vertical over horizontal
+        slope of AB = dy/dx, the ratio of vertical over horizontal
 
 from here, there are multiple solutions using the equations below
 
