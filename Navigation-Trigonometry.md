@@ -32,12 +32,12 @@ Add point C to make a right triangle ABC, such that
 * angle b at point B is parallel to the y-axis, with length dy from point C
 
 from the two points A,B, we know:
-        angle c = 90 degrees
-        dx = xB - xA,  horizontal vector
-        dy = yB - yA,  vertical vector
-        slope of AB = dy/dx, the ratio of vertical over horizontal
+* angle c = 90 degrees
+* dx = xB - xA, horizontal vector, length of the adjacent side
+* dy = yB - yA, vertical vector, length of the opposite side
+* slope of AB = dy/dx, the ratio of vertical over horizontal
 
-from here, there are multiple solutions using the equations below
+From here, there are multiple solutions using the equations below.
 
 ## Trigonometry Functions
 
@@ -61,11 +61,12 @@ the inverse functions return the angle, given the ratio of the two sides
 
 ## Law of Sines
 
-        see: https://www.mathsisfun.com/algebra/trig-sine-law.html 
+The ratios of each side over the sine of its opposing angle are equal.
 
-        The ratios of eadh side over the sine of its opposite angle
-        are equal.
                 opp(a)/sin(a) = opp(b)/sin(b)  = opp(c)/sin(c)
+
+see: https://www.mathsisfun.com/algebra/trig-sine-law.html 
+
 ## Terms
 
 | object           | standard                             | indicates                  | system        |
