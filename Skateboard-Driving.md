@@ -39,7 +39,11 @@ calculations and drawing should be separate
 calc, draw, navigate
         
 todo    
-- collision avoidance 
-        - run through one cone on the way to another
-        - pass by with slight bend
-        - circle, go clear around before continuing same direction                                       
+
+add to aesthetics, choose cone order, collision avoidance
+
+do not run through one cone on the way to another
+
+instead, pass by with slight bend
+
+or, circle, go clear around before continuing same direction                                       
