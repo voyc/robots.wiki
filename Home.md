@@ -31,5 +31,3 @@ Notes on robotics in general:
 [[chat]]
 
 [[sk8]]
-
-[[Navigation Trigonometry]]
