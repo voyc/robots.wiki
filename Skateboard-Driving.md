@@ -1,14 +1,11 @@
 # Skateboard Driving
 
 skateboard cones                                                                                         
-                
-arena of 5 cones
-                
-three events:   
-        barrel racing
-        slalom https://www.youtube.com/watch?v=sYSr-Sft4Zk                                               
-        freestyle
 
+Three events:   
+- barrel racing
+- slalom https://www.youtube.com/watch?v=sYSr-Sft4Zk                                               
+- freestyle
 
 Freestyle Aesthetics:                                                                                               
 - choose order of barrels
@@ -17,31 +14,15 @@ Freestyle Aesthetics:
     - pass by with slight bend, or
     - circle around
 
-One brain part planning future.  Strategy.                                                               
-One brain part executing.  Tactics.                                                                      
-Aesthetics can be found in both: strategy and tactics.                                                   
-                                                                                                         
-strategy -      
-  next three barrels: choose barrel and side                                                             
-  draw route    
-tactics - ?                                                                                              
-  for a given speed, move ahead n pixels
-  am i on the line
-  adjust to get back to the line
-                
-steering                                                                                                 
-    stay between the lines
-    stay on the line
-    aim at a spot       
-    constantly self correct                                                                              
+Multi-tasking:
+- strategy, plot course (see Aesthetics)
+- tactics, steering, staying on course
 
-enter on the left, go clockwise around the cone                                                          
-enter on the right, go counter-clockwise                                                                 
-        
-calculations and drawing should be separate
-calc, draw, navigate
-        
-todo    
+steering:                                                                                                 
+- calc relative bearing
+- set steering angle
 
-add to aesthetics, choose cone order, collision avoidance
-
+plot course:
+- calc entry and exit points for the arc around each cone
+    - enter on the left, go clockwise around the cone
+    - enter on the right, go counter-clockwise
