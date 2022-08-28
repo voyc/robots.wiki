@@ -7,13 +7,16 @@ arena of 5 cones
 three events:   
         barrel racing
         slalom https://www.youtube.com/watch?v=sYSr-Sft4Zk                                               
-        freestyle       
-                                                                                                         
-Aesthetics                                                                                               
-In freestyle, The aesthetic control available:                                                           
+        freestyle
+
+
+Freestyle Aesthetics:                                                                                               
 - choose order of barrels
 - choose direction around each barrel, cw or ccw                                                         
-                
+- collision detect
+    - pass by with slight bend, or
+    - circle around
+
 One brain part planning future.  Strategy.                                                               
 One brain part executing.  Tactics.                                                                      
 Aesthetics can be found in both: strategy and tactics.                                                   
@@ -42,8 +45,3 @@ todo
 
 add to aesthetics, choose cone order, collision avoidance
 
-do not run through one cone on the way to another
-
-instead, pass by with slight bend
-
-or, circle, go clear around before continuing same direction                                       
