@@ -20,3 +20,5 @@ draw line tangential from A to B
 [[Navigation Trigonometry]]
 
 [[Navigation Steering]]
+
+[[OpenCV vs matplotlib]]
