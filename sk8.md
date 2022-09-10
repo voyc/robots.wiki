@@ -2,17 +2,19 @@
 
 ## Autonomy
 
-draw 5 dots at random
+### Route Planning
 
-draw circle around each dot
+- start with 5 points placed at random
 
-pick position on circle A at random
+- draw circle around each point
 
-choose circle B at random
+- pick position on circle A at random
 
-choose side of B: right or left
+- choose circle B at random
 
-draw line tangential from A to B
+- choose side of B: right or left
+
+- draw line tangential from A to B
 
 
 [[Skateboard Driving]]
