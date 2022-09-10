@@ -1,5 +1,7 @@
 # Navigation Steering
 
+# Piloting
+
 the current method works when steering_angle is 0
 
 when steering is <> 0, then heading is changing (as well as position) 
