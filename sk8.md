@@ -25,59 +25,59 @@
 
 [[OpenCV vs matplotlib]]
 
-keep helm within turning radius
-        how to convert turning_radius to min/max relative_bearing
-        can you do a unit test, circling a skate around a cone
-                too tight, it collapses into the cone
-                too loose, it spirals off the page
-        slow down for tight turns
-        gradually speed up with each iteration
+### keep helm within turning radius
+  - how to convert turning_radius to min/max relative_bearing
+  - can you do a unit test, circling a skate around a cone
+    - too tight, it collapses into the cone
+    - too loose, it spirals off the page
+  - slow down for tight turns
+  - gradually speed up with each iteration
 
-events
-        spiral
-        freestyle
-        slalom: straighti-line or course
-        barrel race
-        porch mandala
-        perimeter
-        slalom around the perimeter
-        unit test named patterns, ie spiral
-                run main and sim loop
-                x leave a trail
-                save image and compare image to referencd
-        repeat and timing each run
-                barrel racing: run once and out
-                freestyle: route, run, repeat, until what
-                spiral: plot route, same cone again and again
+### events
+  - spiral
+  - freestyle
+  - slalom: straight-line or course
+  - barrel race
+  - porch mandala
+  - perimeter
+  - slalom around the perimeter
+  - unit test named patterns, ie spiral
+    - run main and sim loop
+    - x leave a trail
+    - save image and compare image to reference
+  - repeat and timing each run
+    - barrel racing: run once and out
+    - freestyle: route, run, repeat, until what
+    - spiral: plot route, same cone again and again
 
-legs
-        line
-        arc
+### legs
+  - line
+  - arc
 
-freestyle patterns
-        spiral
-        perimeter
-        spiral in, out, starting at multiple cones or perimeter
-        figure 8
-        mandalas
-        compulsories
+### freestyle patterns
+  - spiral
+  - perimeter
+  - spiral in, out, starting at multiple cones or perimeter
+  - figure 8
+  - mandalas
+  - compulsories
 
-spiral pattern
-        only one cone in dead center, run a spiral around it, within the arena boundaries
-        no route, just forever circle one cone; gate, cone, gate
-        add reverse
-        find the centermost cone and spiral around it
-        how to plot a route?  cannot.  has to be done at execution time
-                cone center
-                largest circle within arena given center
-                smallest radius
-                largest radius
-                number of circles
-                gradually increasing radius
-        make spiral a leg shape
-                given: center, start radius, end radius, radial pct increase radius each frame
-                        direction, in or out, cw or ccw
-                any arc could be treated as a spiral, i
+### spiral pattern
+  - only one cone in dead center, run a spiral around it, within the arena boundaries
+  - no route, just forever circle one cone; gate, cone, gate
+  - add reverse
+  - find the centermost cone and spiral around it
+  - how to plot a route?  cannot.  has to be done at execution time
+    - cone center
+    - largest circle within arena given center
+    - smallest radius
+    - largest radius
+    - number of circles
+    - gradually increasing radius
+  - make spiral a leg shape
+    - given: center, start radius, end radius, radial pct increase radius each frame
+      - direction, in or out, cw or ccw
+    - any arc could be treated as a spiral, i
 
                         with additional parameters
                                 number of passes
