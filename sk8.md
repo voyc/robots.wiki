@@ -77,7 +77,6 @@
   - make spiral a leg shape
     - given: center, start radius, end radius, radial pct increase radius each frame
       - direction, in or out, cw or ccw
-    - any arc could be treated as a spiral, i
     - any arc could be treated as a spiral
       - with additional parameters
         - number of passes
@@ -86,57 +85,58 @@
       - can a spiral intersect another cone?
         - the spiral leg could be used like a line, as a route to the next cone
 
-place cones per event
-        freestyle
-        barrel racing
-        course racing
-        straight line slalom
-        downhill slalom
-        spiral
+### place cones per event
+  - freestyle
+  - barrel racing
+  - course racing
+  - straight line slalom
+  - downhill slalom
+  - spiral
 
-notes:
-        random options cannot be used for unittests
-        plot route as you go, ala billiards
-        how many cones?  if event = barrel racing, find valid barrels and ignore the extraneous.
-        why are we doing spiral?  why not unittest freestyle first?
-        arena size and gate are passed by args only in sim mode
-        turning radius can be adjusted by machine learning and should be saved with the skate id
+### notes:
+  - random options cannot be used for unittests
+  - plot route as you go, ala billiards
+  - how many cones?  if event = barrel racing, find valid barrels and ignore the extraneous.
+  - why are we doing spiral?  why not unittest freestyle first?
+  - arena size and gate are passed by args only in sim mode
+  - turning radius can be adjusted by machine learning and should be saved with the skate id
 
-refactor ala sk8 sensoryMotorCircuit
-        split into brain parts
-        2 simultaneous tasks
-                fly the drone
-                drive the skate
-        both require navigation and piloting
-        navigator and pilot
-        to navigate - plot a route, strategy
-        to pilot - steer the vehicle along the route, tactics
-        
-        1st time
-                if spec.live:
-                        use OpenCV to read frame from drone camera
-                        use TensorFlow to do object detection and segmentation of cones and skate
-                elif spec.sim:
-                        generate arena, cones, skate
-                use matplotlib to build map and plot route
-        subsequent times:
-                orient new map to master map
-        
-        while running:
-                if spec.live:
-                        use OpenCV to read frame from drone camera
-                        use TensorFlow to do object detection and segmentation of cones and skate
-                elif spec.sim:
-                        plot new position via dead reckoning
-        
-                set gate = skate starting position
-                use matplotlib to plan route: calculate heading, bearings, route
-                use matplotlib to navigate: calculate heading, bearings
-                use matplotlib to pilot: calculate helm, speed
-                use matplotlib to draw map
-                use OpenCV.addWeighted to overlay map on top of camera image
-                use OpenCV to show the finished photo
-                use OpenCV.waitKey(0) to allow user override
+### refactor ala sk8 sensoryMotorCircuit
+  - split into brain parts
+  - 2 simultaneous tasks
+    - fly the drone
+    - drive the skate
+  - both require navigation and piloting
+  - navigator and pilot
+  - to navigate - plot a route, strategy
+  - to pilot - steer the vehicle along the route, tactics
+  -     
+  - 1st time
+    - if spec.live:
+      - use OpenCV to read frame from drone camera
+      - use TensorFlow to do object detection and segmentation of cones and skate
+    - elif spec.sim:
+      - generate arena, cones, skate
+    - use matplotlib to build map and plot route
+  - subsequent times:
+    - orient new map to master map
+  -     
+  - while running:
+    - if spec.live:
+      - use OpenCV to read frame from drone camera
+      - use TensorFlow to do object detection and segmentation of cones and skate
+    - elif spec.sim:
+      - plot new position via dead reckoning
+  -     
+    - set gate = skate starting position
+    - use matplotlib to plan route: calculate heading, bearings, route
+    - use matplotlib to navigate: calculate heading, bearings
+    - use matplotlib to pilot: calculate helm, speed
+    - use matplotlib to draw map
+    - use OpenCV.addWeighted to overlay map on top of camera image
+    - use OpenCV to show the finished photo
+    - use OpenCV.waitKey(0) to allow user override
+
 
 unittest one lap of freestyle
         pass specs from unittest to main loop, using saved game
