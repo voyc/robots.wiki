@@ -200,7 +200,7 @@ Place cones per event.
       - use TensorFlow to do object detection and segmentation of cones and skate
     - elif spec.sim:
       - plot new position via dead reckoning
-  -  huh
+  - huh
     - set gate = skate starting position
     - use matplotlib to plan route: calculate heading, bearings, route
     - use matplotlib to navigate: calculate heading, bearings
