@@ -100,6 +100,7 @@
   - why are we doing spiral?  why not unittest freestyle first?
   - arena size and gate are passed by args only in sim mode
   - turning radius can be adjusted by machine learning and should be saved with the skate id
+  - Course racing can have no more that 180 turns, no cloverleafs.  Cloverleafs are not possible with more than one skate on the track.
 
 ### refactor ala sk8 sensoryMotorCircuit
   - split into brain parts
@@ -170,7 +171,9 @@
   - why are we doing laps?
     - only course racing uses laps
     - are we setting up for course racing?
-
+  - a freestyle lap (is this a lap?)
+    - choose pattern, stay 3 laps ahead
+    - choose cones and sides, depending on pattern
 ### operator controls
   - event name
   - start
@@ -204,16 +207,10 @@
   - freestyle, a chain of patterns, planned in advance, or chosen on the fly 
   - add imaginary points
 
-### pattern recognition
-  - gate
-  - straight-line
-  - mandala
+Event vs Pattern
 
-### a freestyle lap
-        choose pattern, stay 3 laps ahead
-        choose cones and sides, depending on pattern
+Pattern Recognition
 
-### unit test each pattern
+It should be possible to recognize patterns of cones, such as a gate, straight-line, or mandala, and determine from that event is intended.
 
-### course racing can have no more that 180 turns, no cloverleafs
-  - cloverleafs not possible with more than one skate on the track
+Task: unit test each pattern
