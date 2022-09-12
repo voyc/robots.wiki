@@ -78,13 +78,13 @@
     - given: center, start radius, end radius, radial pct increase radius each frame
       - direction, in or out, cw or ccw
     - any arc could be treated as a spiral, i
-
-                        with additional parameters
-                                number of passes
-                                radial change per frame
-                        set by plotRoute
-                        can a spiral intersect another cone?
-                                the spiral leg could be used like a line, as a route to the next cone
+    - any arc could be treated as a spiral
+      - with additional parameters
+        - number of passes
+        - radial change per frame
+      - set by plotRoute
+      - can a spiral intersect another cone?
+        - the spiral leg could be used like a line, as a route to the next cone
 
 place cones per event
         freestyle
