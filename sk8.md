@@ -127,7 +127,7 @@
       - use TensorFlow to do object detection and segmentation of cones and skate
     - elif spec.sim:
       - plot new position via dead reckoning
-  -     
+  -  huh
     - set gate = skate starting position
     - use matplotlib to plan route: calculate heading, bearings, route
     - use matplotlib to navigate: calculate heading, bearings
@@ -136,113 +136,84 @@
     - use OpenCV.addWeighted to overlay map on top of camera image
     - use OpenCV to show the finished photo
     - use OpenCV.waitKey(0) to allow user override
+### unittest one lap of freestyle
+  - pass specs from unittest to main loop, using saved game
+  - lap counter
+  - write loop with funky (optional)
+  - run one lap with trail, save final image, stop
+  - after each lap and event, skate returns to start orientation at gate
 
+### in normal live mode
+  - operator passes event name to computer
+  - all other info derived from camera
+  - if we do an afternoon of multiple events,
+    - do we restart the computer for each event?
+      - reset cones
+      - restart computer with new event name
+    - or
+      - let computer sit in a wait loop
+      - operator can restart with new event name
 
-unittest one lap of freestyle
-        pass specs from unittest to main loop, using saved game
-        lap counter
-        write loop with funky (optional)
-        run one lap with trail, save final image, stop
-        after each lap and event, skate returns to start orientation at gate
+### lap counter
+  - add lap counter
+  - frames, laps, elapsed, top speed
+  - start time, log with timer
+  - display all specs
+  - numlaps = 1
+    - freestyle
+      - lap concept is inadequate
+      - lap, do not return to finish gate until
+    - slalom laps, return to starting gate and begin again
+    - barrel laps
+    - slalom and barrel racing
+      - one lap, stop, begin again
+  - why are we doing laps?
+    - only course racing uses laps
+    - are we setting up for course racing?
 
-in normal live mode
-        operator passes event name to computer
-        all other info derived from camera
+### operator controls
+  - event name
+  - start
+  - stop - skate moves to gate, in start orientation
+  - kill - emergency stop everything
 
+### gates
+  - allow human skaters
+  - two gates, start and finish, may be the same with opposite orientation
+  - two points for each gate, right and left
+  -
+### style points
+  - aesthetics
+  - in route planning
+  - in piloting
 
-if we do an afternoon of multiple events,
-        do we restart the computer for each event?
-        yes.
-                reset cones
-                restart computer with new event name
-        or
-                let computer sit in a wait loop
-                operator can restart with new event name
+### patterns
+  - starting gate, speed between two cones to first cone
+  - finish gate, speed between two cones from last cone
+  - return to home (rth), land on a point.
+  - slalom, along a selected set of cones
+  - perimeter, around a selected set of cones
+  - spiral in, from and to selected cones
+  - spiral out, from and to selected cones
+  - three-leaf clover
+  - barrel race, three-leaf clover plus two gates
+  - figure 8, a set of two cones, or two groups of cones
+  - s-curve, half of a figure 8
+  - full course random, today's planRoute()
+  - course racing, static course with laps, and two gates
+  - freestyle, a chain of patterns, planned in advance, or chosen on the fly 
+  - add imaginary points
 
-lap counter
-        add lap counter
-        frames, laps, elapsed, top speed
-        start time, log with timer
-        display all specs
-        numlaps = 1
+### pattern recognition
+  - gate
+  - straight-line
+  - mandala
 
-operator controls
-        event name
-        start
-        stop - skate moves to gate, in start orientation 
-        kill - emergency stop everything
+### a freestyle lap
+        choose pattern, stay 3 laps ahead
+        choose cones and sides, depending on pattern
 
-gates
-        allow human skaters
-        two gates, start and finish, may be the same with opposite orientation
-        two points for each gate, right and left
-        
-style points
-        aesthetics
-        in route planning
-        in piloting
+### unit test each pattern
 
-in freestyle
-        lap concept is inadequate
-        lap, do not return to finish gate until 
-
-slalom laps, return to starting gate and begin again
-barrel laps
-
-slalom and barrel racing
-        one lap, stop, begin again
-
-why are we doing laps?
-        only course racing uses laps
-        are we setting up for course racing?
-
-patterns
-        starting gate, speed between two cones to first cone
-        finish gate, speed between two cones from last cone
-        return to home (rth), land on a point.
-        slalom, along a selected set of cones
-        perimeter, around a selected set of cones
-        spiral in, from and to selected cones
-        spiral out, from and to selected cones
-        three-leaf clover
-        barrel race, three-leaf clover plus two gates
-        figure 8, a set of two cones, or two groups of cones
-        s-curve, half of a figure 8
-        full course random, today's planRoute()
-        course racing, static course with laps, and two gates
-        freestyle, a chain of patterns, planned in advance, or chosen on the fly
-        add imaginary points
-
-pattern recognition
-        gate
-        straight-line
-        mandala
-
-a freestyle lap
-        choose n cones
-        choose a pattern
-
-unit test each pattern
-
-some of our psychological programming is a result of human interactions
-some human actions are enforced by sociological patterns
-
-
-course racing can have no more that 180 turns, no cloverleafs
-        cloverleafs not possible with more than one skate on the track
-
-choose pattern, stay 3 laps ahead
-choose cones and sides, depending on pattern
-
-
-American Wire Gauge (AWG) bigger gauge : thinner wire
-I have .1 and .5 mm wire, enameled copper
-jumper wire
-
-south is blue, north is red
-
-cross-sectional area vs diameter
-A = D2 pi/4
-diameter squared times pi divided by pi
-for bunched wire, same equation but multiply by n numbers of wires
-
+### course racing can have no more that 180 turns, no cloverleafs
+  - cloverleafs not possible with more than one skate on the track
