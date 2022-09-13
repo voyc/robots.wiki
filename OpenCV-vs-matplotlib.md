@@ -9,7 +9,9 @@ data format
   - and you can mix and match both systems, so long as you know the differences 
   - in the way they handle the array
 color model
+
   - by default, matplotlib uses RGB, opencv uses BGR
+
 alpha channel
   - by default, array shape is (y,x,3)
   - can be changed to (y,x,4), for RGBA or BGRA 
@@ -17,19 +19,23 @@ alpha channel
   -   - y,x,d = myarray.shape
   -   - numpy.dstack( ( myarray, numpy.zeros((y, x)) ) )
   -   - https://stackoverflow.com/questions/39642721/adding-alpha-channel-to-rgb-array-using-numpy
+
 display
   - by default, matplotlib produces a graph
   -   - with x,y,z axis, with tickmarks and scale
   -   - the graph is positioned with margins inside a resizeable window
   - opencv gives a full-size image in a fixed-size window
+
 animation
   - both systems provide systems for animation and user-input handling
   - matplotlib FuncAnimation allows for an incremental blit 
   - matplotlib allows you to change the data of objects already in the plot
   - opencv requires you to rewrite the whole screen
+
 user input
   - both systems allow you to wait for a key press
   - both systems provide an event-handler for keyboard and mouse events
+
 tiling
   - numpy hstack() and vstack() can be used to tile multiple images into one
   - in addition, matplotlib uses the Figure->Axes->Plot heirarchy of subplots
