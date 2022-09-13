@@ -40,18 +40,19 @@ tiling
   - numpy hstack() and vstack() can be used to tile multiple images into one
   - in addition, matplotlib uses the Figure->Axes->Plot heirarchy of subplots
 
+how to overlay transparent plot on top of a photo//
 1. convert plot to image//
 google: convert matplotlib figure to numpy array opencv//
 https://www.autoscripts.net/convert-matplotlib-figure-to-cv2-image///
-//
+
 2. overlay transparent plot on top of image//
 https://docs.opencv.org/3.4/d5/dc4/tutorial_adding_images.html//
-//
+
 in cv2,//
 use cv2.inRange() to make a mask//
 use cv2.bitwise_and() to make masked image//
 see ../sk8/visualcortex.py//
-//
+
 in matplotlib,//
 use imshow() twice, where second, top, image has alpha channel//
 https://stackoverflow.com/questions/49025832/combine-picture-and-plot-with-matplotlib-with-alpha-channel/
