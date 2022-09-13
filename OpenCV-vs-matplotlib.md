@@ -41,7 +41,7 @@ tiling
   - in addition, matplotlib uses the Figure->Axes->Plot heirarchy of subplots
 
 how to overlay transparent plot on top of a photo//
-1. convert plot to image//
+1. convert plot to image\\
 google: convert matplotlib figure to numpy array opencv//
 https://www.autoscripts.net/convert-matplotlib-figure-to-cv2-image///
 
